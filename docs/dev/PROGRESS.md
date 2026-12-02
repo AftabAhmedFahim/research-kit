@@ -35,7 +35,7 @@ Resuming? Continue from the first unchecked task below.
 - [ ] 3.5 Full validator
 - [ ] 3.6 Pilot mode `survey`
 - [ ] 3.7 Pilot mode `write`
-- [ ] 3.8 `examples/toy-project/` (SYNTHETIC)
+- [x] 3.8 `examples/toy-project/` (SYNTHETIC)
 - [ ] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
 - [ ] 3.10 `docs/dev/FEEDBACK.md`
 - [ ] 3.11 Session 1 handoff
