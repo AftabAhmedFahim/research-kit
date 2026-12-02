@@ -28,8 +28,8 @@ Resuming? Continue from the first unchecked task below.
 - [ ] 2.3 Write `docs/dev/sources.md` for all 12 modes
 
 **Phase 3: Core and pilot modes**
-- [ ] 3.1 `shared/*.md` (grounding, workspace, citations, environments, interop, venues)
-- [ ] 3.2 Router `SKILL.md` listing all 12 modes
+- [x] 3.1 `shared/*.md` (grounding, workspace, citations, environments, interop, venues)
+- [x] 3.2 Router `SKILL.md` listing all 12 modes
 - [x] 3.3 `scripts/po_tools.py` (help, version, exit codes) + tests
 - [x] 3.4 `scripts/search.py` + fixtures + tests
 - [ ] 3.5 Full validator
