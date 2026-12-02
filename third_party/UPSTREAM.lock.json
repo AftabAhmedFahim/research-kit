@@ -1,0 +1,357 @@
+[
+  {
+    "repo": "Ar9av/PaperOrchestra",
+    "sha": "bd37acd31b96be75df0ac93f97070aa80c354c2c",
+    "license": "MIT",
+    "paths": [
+      "skills/claim-evidence-audit/SKILL.md",
+      "skills/claim-evidence-audit/references/citation-audit.md",
+      "skills/claim-evidence-audit/references/schemas.md",
+      "skills/claim-evidence-audit/scripts/claimlib.py",
+      "skills/claim-evidence-audit/scripts/coverage_gate.py",
+      "skills/claim-evidence-audit/scripts/extract_claims.py",
+      "skills/claim-evidence-audit/scripts/metric_sanity.py",
+      "skills/literature-review-agent/",
+      "skills/paper-autoraters/SKILL.md",
+      "skills/paper-orchestra/"
+    ],
+    "used_in": [
+      "read",
+      "write",
+      "review",
+      "cite"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "blader/humanizer",
+    "sha": "a32f24407364c74c812b43c15926d638bee1e072",
+    "license": "MIT",
+    "paths": [
+      "SKILL.md"
+    ],
+    "used_in": [
+      "polish"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "Galaxy-Dawn/claude-scholar",
+    "sha": "a37613ce49bd3e1fafce05cd47ac804bc9d5d04f",
+    "license": "MIT",
+    "paths": [
+      "skills/citation-verification/SKILL.md",
+      "skills/citation-verification/references/api-usage.md",
+      "skills/citation-verification/references/common-errors.md",
+      "skills/citation-verification/references/verification-rules.md",
+      "skills/kaggle-learner/SKILL.md",
+      "skills/kaggle-learner/references/knowledge/tabular/amp-parkinsons-2021.md",
+      "skills/kaggle-learner/references/knowledge/time-series/hms-2024.md",
+      "skills/ml-paper-writing/SKILL.md",
+      "skills/nature-response/SKILL.md",
+      "skills/nature-response/references/action-mapping.md",
+      "skills/nature-response/references/comment-taxonomy.md",
+      "skills/nature-response/references/difficult-cases.md",
+      "skills/nature-response/references/qa-checklist.md",
+      "skills/paper-self-review/SKILL.md",
+      "skills/paper-self-review/references/FINAL-VERDICT.md",
+      "skills/paper-self-review/references/SECTION-CHECKLIST.md",
+      "skills/publication-chart-skill/SKILL.md",
+      "skills/publication-chart-skill/references/chart-selection.md",
+      "skills/publication-chart-skill/references/publication-qa-checklist.md",
+      "skills/research-ideation/SKILL.md",
+      "skills/research-ideation/references/research-contract.md",
+      "skills/results-analysis/SKILL.md",
+      "skills/results-analysis/references/analysis-depth.md",
+      "skills/results-analysis/references/common-pitfalls.md",
+      "skills/results-analysis/references/statistical-methods.md",
+      "skills/results-analysis/references/statistical-reporting.md",
+      "skills/results-report/SKILL.md",
+      "skills/results-report/references/EVIDENCE-PROPAGATION.md",
+      "skills/results-report/references/decision-oriented-analysis.md",
+      "skills/results-report/references/statistical-completeness.md",
+      "skills/review-response/SKILL.md",
+      "skills/review-response/references/response-strategies.md",
+      "skills/review-response/references/review-classification.md",
+      "skills/writing-anti-ai/SKILL.md",
+      "skills/writing-anti-ai/references/patterns-english.md",
+      "skills/writing-anti-ai/references/phrases-to-cut.md"
+    ],
+    "used_in": [
+      "idea",
+      "survey",
+      "dataset",
+      "experiment",
+      "kaggle",
+      "write",
+      "figures",
+      "review",
+      "revise",
+      "cite",
+      "polish"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "google-deepmind/science-skills",
+    "sha": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+    "license": "Apache-2.0",
+    "paths": [
+      "SKILL_LICENSES.md",
+      "skills/literature_search_arxiv/SKILL.md",
+      "skills/literature_search_arxiv/references/query_syntax.md",
+      "skills/literature_search_arxiv/scripts/download_paper.py",
+      "skills/literature_search_arxiv/scripts/download_paper_source.py",
+      "skills/literature_search_arxiv/scripts/search_arxiv.py",
+      "skills/literature_search_openalex/SKILL.md",
+      "skills/literature_search_openalex/references/works.md",
+      "skills/literature_search_openalex/scripts/openalex_cli.py"
+    ],
+    "used_in": [
+      "survey",
+      "read"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "google-research/paper-orchestra",
+    "sha": "d9bae997e793a015ed38bb1605be9eb58c00284f",
+    "license": "Apache-2.0",
+    "paths": [
+      "autoraters/agent_review.py",
+      "methods/agents/content_refinement_agent.py",
+      "methods/agents/literature_review_agent.py",
+      "methods/prompts/content_refinement_agent.py",
+      "methods/prompts/format_agent.py",
+      "methods/prompts/literature_review_agent.py",
+      "methods/prompts/outline_agent.py",
+      "methods/prompts/section_writing_agent.py",
+      "templates/cvpr2025/",
+      "templates/iclr2025/",
+      "utils/prompt_utils.py",
+      "utils/scholar_utils.py"
+    ],
+    "used_in": [
+      "write",
+      "figures"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "huggingface/skills",
+    "sha": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+    "license": "Apache-2.0",
+    "paths": [
+      "apps/quests/03_publish-hub-dataset.md",
+      "skills/hf-cli/SKILL.md",
+      "skills/huggingface-datasets/SKILL.md",
+      "skills/huggingface-papers/SKILL.md",
+      "skills/trl-training/SKILL.md"
+    ],
+    "used_in": [
+      "dataset",
+      "experiment"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "JeanDiable/academic-research-plugin",
+    "sha": "035709cfab9633b21c657c7b95e3cb39599c95eb",
+    "license": "MIT",
+    "paths": [
+      "lib/bibtex_utils.py",
+      "lib/paper_search.py",
+      "skills/idea-to-proposal/SKILL.md",
+      "skills/idea-to-proposal/references/evaluation-rubric.md",
+      "skills/literature-survey/SKILL.md",
+      "skills/paper-polishing/SKILL.md",
+      "skills/paper-reviewing/SKILL.md",
+      "skills/paper-reviewing/references/conference_formats.md",
+      "skills/paper-triggered-survey/SKILL.md",
+      "skills/rebuttal/SKILL.md",
+      "skills/rebuttal/references/rebuttal_guidelines.md",
+      "skills/survey-writing/SKILL.md"
+    ],
+    "used_in": [
+      "idea",
+      "survey",
+      "review",
+      "revise",
+      "cite",
+      "polish"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "sha": "4c84072e38c381581b8217a314211d24cc20a4d3",
+    "license": "MIT",
+    "paths": [
+      "skills/hypothesis-generation/SKILL.md",
+      "skills/hypothesis-generation/assets/evidence_ledger_template.csv",
+      "skills/hypothesis-generation/assets/search_boundary_template.json",
+      "skills/hypothesis-generation/references/literature_search_strategies.md",
+      "skills/peer-review/SKILL.md",
+      "skills/peer-review/assets/claim_evidence_matrix_template.csv",
+      "skills/peer-review/assets/review_scaffold_template.md",
+      "skills/peer-review/references/common_issues.md",
+      "skills/scholar-evaluation/SKILL.md",
+      "skills/scientific-brainstorming/SKILL.md",
+      "skills/scientific-brainstorming/references/idea_evaluation.md",
+      "skills/scientific-critical-thinking/SKILL.md",
+      "skills/scientific-visualization/SKILL.md",
+      "skills/scientific-visualization/assets/publication.mplstyle",
+      "skills/scientific-visualization/references/color_palettes.md",
+      "skills/scientific-visualization/references/journal_requirements.md",
+      "skills/scientific-visualization/references/publication_guidelines.md",
+      "skills/scientific-writing/SKILL.md",
+      "skills/scientific-writing/references/authorship_ai_confidentiality.md",
+      "skills/scientific-writing/references/figures_tables.md",
+      "skills/scientific-writing/references/writing_principles.md",
+      "skills/venue-templates/SKILL.md",
+      "skills/venue-templates/references/conferences_formatting.md",
+      "skills/venue-templates/references/cs_conference_style.md",
+      "skills/venue-templates/references/ml_conference_style.md"
+    ],
+    "used_in": [
+      "idea",
+      "write",
+      "figures",
+      "review",
+      "polish"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "NVIDIA/nvidia-kaggle",
+    "sha": "2b78cf29f5f30680764292a6592de8d53d4147a8",
+    "license": "MIT",
+    "paths": [
+      "skills/nvidia-kaggle-skill/SKILL.md",
+      "skills/nvidia-kaggle-skill/kernel-setup.md",
+      "skills/nvidia-kaggle-skill/kernels.md",
+      "skills/nvidia-kaggle-skill/research-brief.md",
+      "skills/nvidia-kaggle-skill/scripts/submission_quota.py",
+      "skills/nvidia-kaggle-skill/scripts/upload_dataset.py",
+      "skills/nvidia-kaggle-skill/submission.md",
+      "skills/nvidia-kaggle-skill/writeups.md"
+    ],
+    "used_in": [
+      "dataset",
+      "kaggle"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "Orchestra-Research/AI-Research-SKILLs",
+    "sha": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "license": "MIT",
+    "paths": [
+      "03-fine-tuning/peft/SKILL.md",
+      "03-fine-tuning/peft/references/troubleshooting.md",
+      "05-data-processing/nemo-curator/SKILL.md",
+      "05-data-processing/nemo-curator/references/deduplication.md",
+      "06-post-training/trl-fine-tuning/SKILL.md",
+      "10-optimization/ml-training-recipes/SKILL.md",
+      "10-optimization/ml-training-recipes/references/experiment-loop.md",
+      "11-evaluation/lm-evaluation-harness/SKILL.md",
+      "11-evaluation/lm-evaluation-harness/references/benchmark-guide.md",
+      "20-ml-paper-writing/academic-plotting/SKILL.md",
+      "20-ml-paper-writing/academic-plotting/references/data-visualization.md",
+      "20-ml-paper-writing/academic-plotting/references/style-guide.md",
+      "20-ml-paper-writing/ml-paper-writing/SKILL.md",
+      "20-ml-paper-writing/ml-paper-writing/references/checklists.md",
+      "20-ml-paper-writing/ml-paper-writing/references/citation-workflow.md",
+      "20-ml-paper-writing/ml-paper-writing/references/writing-guide.md",
+      "20-ml-paper-writing/ml-paper-writing/templates/acl/acl_latex.tex",
+      "20-ml-paper-writing/ml-paper-writing/templates/acl/formatting.md",
+      "20-ml-paper-writing/systems-paper-writing/SKILL.md",
+      "21-research-ideation/brainstorming-research-ideas/SKILL.md"
+    ],
+    "used_in": [
+      "idea",
+      "dataset",
+      "experiment",
+      "write",
+      "figures",
+      "polish"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "ultimatile/arxiv-skills",
+    "sha": "ade1336446d91038b45673ff540202fc23d2d7c7",
+    "license": "MIT",
+    "paths": [
+      "skills/arxiv-doc-builder/SKILL.md",
+      "skills/arxiv-doc-builder/arxiv_doc_builder/arxiv_id.py",
+      "skills/arxiv-doc-builder/arxiv_doc_builder/arxiv_metadata.py",
+      "skills/arxiv-doc-builder/arxiv_doc_builder/convert_latex.py",
+      "skills/arxiv-doc-builder/arxiv_doc_builder/fetch_paper.py",
+      "skills/arxiv-doc-builder/references/multiple-documentclass.md",
+      "skills/arxiv-doc-builder/references/output-format.md",
+      "skills/arxiv-doc-builder/references/pandoc-failures.md",
+      "skills/arxiv-doc-builder/references/pandoc-runaway.md",
+      "skills/arxiv-doc-builder/references/pdf-conversion.md",
+      "skills/arxiv-doc-builder/references/source-edits.md",
+      "skills/arxiv-doc-builder/references/unknown-arity-macros.md",
+      "skills/arxiv-lookup/SKILL.md"
+    ],
+    "used_in": [
+      "read"
+    ],
+    "last_reviewed": "2026-12-02"
+  },
+  {
+    "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "sha": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+    "license": "MIT",
+    "paths": [
+      "skills/ablation-planner/SKILL.md",
+      "skills/analyze-results/SKILL.md",
+      "skills/arxiv/SKILL.md",
+      "skills/auto-review-loop/SKILL.md",
+      "skills/citation-audit/SKILL.md",
+      "skills/citation-crosscheck/SKILL.md",
+      "skills/citation-crosscheck/scripts/cx_verify.py",
+      "skills/comm-lit-review/SKILL.md",
+      "skills/experiment-audit/SKILL.md",
+      "skills/experiment-bridge/SKILL.md",
+      "skills/experiment-plan/SKILL.md",
+      "skills/figure-spec/SKILL.md",
+      "skills/idea-creator/SKILL.md",
+      "skills/idea-discovery/SKILL.md",
+      "skills/kill-argument/SKILL.md",
+      "skills/novelty-check/SKILL.md",
+      "skills/openalex/SKILL.md",
+      "skills/paper-claim-audit/SKILL.md",
+      "skills/rebuttal/SKILL.md",
+      "skills/research-lit/SKILL.md",
+      "skills/research-refine/SKILL.md",
+      "skills/research-review/SKILL.md",
+      "skills/resubmit-pipeline/SKILL.md",
+      "skills/result-to-claim/SKILL.md",
+      "skills/run-experiment/SKILL.md",
+      "skills/semantic-scholar/SKILL.md",
+      "skills/shared-references/citation-discipline.md#L1-L559",
+      "skills/shared-references/evidence-precheck.md",
+      "skills/shared-references/experiment-integrity.md",
+      "skills/training-check/SKILL.md",
+      "tools/arxiv_fetch.py",
+      "tools/openalex_fetch.py",
+      "tools/semantic_scholar_fetch.py",
+      "tools/verify_papers.py"
+    ],
+    "used_in": [
+      "idea",
+      "survey",
+      "read",
+      "experiment",
+      "figures",
+      "review",
+      "revise",
+      "cite"
+    ],
+    "last_reviewed": "2026-12-02"
+  }
+]
