@@ -20,7 +20,7 @@ Resuming? Continue from the first unchecked task below.
 - [x] 1.3 Validator skeleton and CI skeleton
 - [x] 1.4 `claude plugin validate .` passes locally
 - [x] 1.5 Create the private GitHub repo, push, add topics
-- [ ] 1.6 CI green on main
+- [x] 1.6 CI green on main
 
 **Phase 2: Upstream intake**
 - [ ] 2.1 Shallow-clone every §3.1 repo into `.upstream/`; record SHAs
