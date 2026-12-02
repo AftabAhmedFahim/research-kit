@@ -37,7 +37,7 @@ Resuming? Continue from the first unchecked task below.
 - [ ] 3.7 Pilot mode `write`
 - [x] 3.8 `examples/toy-project/` (SYNTHETIC)
 - [ ] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
-- [ ] 3.10 `docs/dev/FEEDBACK.md`
+- [x] 3.10 `docs/dev/FEEDBACK.md`
 - [ ] 3.11 Session 1 handoff
 
 ### Session 2: Modes
