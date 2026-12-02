@@ -1,0 +1,15 @@
+{
+  "name": "research-kit",
+  "description": "Research workflow skills for ML/NLP/CV teams",
+  "owner": {
+    "name": "Aftab Ahmed Fahim",
+    "url": "https://github.com/AftabAhmedFahim"
+  },
+  "plugins": [
+    {
+      "name": "research-kit",
+      "source": "./plugins/research-kit",
+      "description": "One skill, 12 research modes"
+    }
+  ]
+}

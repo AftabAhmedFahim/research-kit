@@ -1,0 +1,24 @@
+{
+  "name": "research-kit",
+  "description": "One research skill with 12 modes for ML/NLP/CV teams: ideas, literature surveys, paper reading, datasets, experiments, Kaggle, LaTeX papers, figures, reviews, rebuttals, citation audits and polishing.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aftab Ahmed Fahim",
+    "url": "https://github.com/AftabAhmedFahim"
+  },
+  "homepage": "https://github.com/AftabAhmedFahim/research-kit",
+  "repository": "https://github.com/AftabAhmedFahim/research-kit",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "academic-writing",
+    "latex",
+    "literature-review",
+    "citations",
+    "machine-learning",
+    "nlp",
+    "computer-vision",
+    "kaggle",
+    "huggingface"
+  ]
+}
