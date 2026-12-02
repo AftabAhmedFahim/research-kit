@@ -1,0 +1,135 @@
+# research-kit build progress
+
+Plan: [docs/dev/plan.md](plan.md). Session prompts: [docs/dev/PROMPTS.md](PROMPTS.md).
+Resuming? Continue from the first unchecked task below.
+
+## Tasks
+
+### Session 1: Foundation
+
+**Phase 0: Preflight**
+- [x] 0.1 Check tool versions and log them (see *Environment*)
+- [x] 0.2 `gh auth status` OK; `AftabAhmedFahim/research-kit` does not exist yet
+- [x] 0.3 Read the §4 official docs; log verified facts and deviations
+- [x] 0.4 `git init -b main`; move plan, prompts and seed into `docs/dev/`
+- [x] 0.5 Create PROGRESS.md with every task
+
+**Phase 1: Scaffold and remote**
+- [ ] 1.1 Layout, LICENSE, .gitignore, .gitattributes
+- [ ] 1.2 Manifests (`marketplace.json`, `plugin.json`) and a stub router
+- [ ] 1.3 Validator skeleton and CI skeleton
+- [ ] 1.4 `claude plugin validate .` passes locally
+- [ ] 1.5 Create the private GitHub repo, push, add topics
+- [ ] 1.6 CI green on main
+
+**Phase 2: Upstream intake**
+- [ ] 2.1 Shallow-clone every §3.1 repo into `.upstream/`; record SHAs
+- [ ] 2.2 Confirm licenses at those SHAs; copy license texts; fill `UPSTREAM.lock.json`
+- [ ] 2.3 Write `docs/dev/sources.md` for all 12 modes
+
+**Phase 3: Core and pilot modes**
+- [ ] 3.1 `shared/*.md` (grounding, workspace, citations, environments, interop, venues)
+- [ ] 3.2 Router `SKILL.md` listing all 12 modes
+- [ ] 3.3 `scripts/po_tools.py` (help, version, exit codes) + tests
+- [ ] 3.4 `scripts/search.py` + fixtures + tests
+- [ ] 3.5 Full validator
+- [ ] 3.6 Pilot mode `survey`
+- [ ] 3.7 Pilot mode `write`
+- [ ] 3.8 `examples/toy-project/` (SYNTHETIC)
+- [ ] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
+- [ ] 3.10 `docs/dev/FEEDBACK.md`
+- [ ] 3.11 Session 1 handoff
+
+### Session 2: Modes
+
+**Phase 4: Remaining modes**
+- [ ] 4.0 Apply `docs/dev/FEEDBACK.md`
+- [ ] 4.1 Mode `cite`
+- [ ] 4.2 Mode `read`
+- [ ] 4.3 Mode `review`
+- [ ] 4.4 Mode `revise`
+- [ ] 4.5 Mode `polish`
+- [ ] 4.6 Mode `idea`
+- [ ] 4.7 Mode `figures`
+- [ ] 4.8 Mode `experiment`
+- [ ] 4.9 Mode `dataset`
+- [ ] 4.10 Mode `kaggle`
+- [ ] 4.11 12 `commands/` files; remove the "coming in v0.1.0" marks
+- [ ] 4.12 `claude plugin details research-kit` shows 1 skill and 12 commands
+- [ ] 4.13 Session 2 handoff
+
+### Session 3: Ship
+
+**Phase 5: Installers and release automation**
+- [ ] 5.0 Apply `docs/dev/FEEDBACK.md`
+- [ ] 5.1 `tools/build_zip.py`
+- [ ] 5.2 `install.sh`
+- [ ] 5.3 `install.ps1`
+- [ ] 5.4 `release.yml`, `upstream-watch.yml`, `dependabot.yml`
+- [ ] 5.5 Installer tests in a temporary HOME from a local ZIP; ZIP top-level folder verified
+
+**Phase 6: Documentation**
+- [ ] 6.1 README.md
+- [ ] 6.2 docs/: INSTALL, USAGE, ARCHITECTURE, HOW-IT-WAS-BUILT, MAINTAINING, TESTING, RESPONSIBLE-USE, FAQ
+- [ ] 6.3 CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CHANGELOG, NOTICE, CITATION.cff, issue and PR templates
+- [ ] 6.4 Link check; first-time-user pass on the README; CI green
+
+**Phase 7: Verify and ship**
+- [ ] 7.1 Definition-of-done checklist
+- [ ] 7.2 Manual trigger cases for at least 4 modes with `claude -p`
+- [ ] 7.3 CHANGELOG, tag `v0.1.0`, push the tag
+- [ ] 7.4 Release has the ZIP and SHA256SUMS
+- [ ] 7.5 Make the repo public
+- [ ] 7.6 Clean-HOME installs against the live repo (curl one-liner, PowerShell one-liner, plugin install)
+- [ ] 7.7 Session 3 handoff and final report
+
+## Environment (Phase 0, 2026-12-02)
+
+| Tool | Version / status |
+|---|---|
+| OS | Windows 11 Pro 10.0.26200 (Git Bash + Windows PowerShell 5.1) |
+| git | 2.51.0.windows.1 |
+| gh | 2.98.0, logged in as AftabAhmedFahim (ssh protocol; scopes `repo`, `gist`, `read:org`, `admin:public_key`) |
+| python3 | **not on PATH** (Windows Store alias). `python` = 3.12.10, `py` = 3.13.7. No 3.9 locally (CI covers it) |
+| claude | 2.1.332 (Claude Code) |
+| node / npx | 24.12.0 / 11.6.2 |
+| latexmk / pdflatex | **missing**, so the toy paper cannot be compiled locally |
+| pdftotext | 4.00 (xpdf); `pdftoppm` missing |
+| shellcheck | **missing**, so shellcheck runs only in CI |
+| pwsh | **missing**; Windows PowerShell 5.1 is used to test `install.ps1` locally |
+| pytest | not installed globally; installed into the project-local `.venv/` (gitignored) |
+
+## Decisions
+
+- **Single-run build.** The user's prompt asked for every phase in one run, stopping only at Hard stops. The three sessions are kept as checkpoints in this file. Handoff notes are still written at each session boundary so a later run can resume. FEEDBACK.md checkpoints had no user notes during this run.
+- **Repo is this folder.** The starter folder becomes the repo, as PROMPTS.md describes. `plan.md`, `PROMPTS.md` and `seed/` were *moved* into `docs/dev/` (not copied), so the repo root matches the §5.1 layout. The seed lives at `docs/dev/seed/` for provenance.
+- **Folder permissions.** `C:\dev\research-kit-starter` inherited read-only access for Users from `C:\dev`. The current user owns the folder, so it granted itself Modify on this folder only (`icacls C:\dev\research-kit-starter /grant "AFTAB_AHMED\aftab:(OI)(CI)M"`). Nothing outside the project folder changed. To revert: `icacls C:\dev\research-kit-starter /remove:g "AFTAB_AHMED\aftab"`.
+- **Local test environment.** pytest is installed into a project-local `.venv/` so nothing outside the project changes.
+
+## Verified facts from the official docs (read 2026-12-02)
+
+- Plugin manifest `.claude-plugin/plugin.json`: only `name` is required. `repository` is a **string**. `author` is an object with required `name`. Component paths must start with `./`. Only `plugin.json` goes inside `.claude-plugin/`; `skills/`, `commands/` go at the plugin root.
+- Plugin names must not start with `claude-`, `anthropic-`, `anthropics-`, `cc-plugin-`. `research-kit` is fine.
+- Skills run as `/<plugin>:<skill-dir>`; `commands/<file>.md` runs as `/<plugin>:<file>`. The docs call commands "the older format", superseded by skills for new work, but they still load. Command frontmatter accepts `description` and `argument-hint`. `$ARGUMENTS` is substituted; if no placeholder is present the arguments are appended as `ARGUMENTS: <value>`.
+- `${CLAUDE_SKILL_DIR}` is substituted in skill Markdown bodies in Claude Code (and Cowork). In claude.ai chat the skill folder is copied into the sandbox and paths should be relative to SKILL.md.
+- `marketplace.json`: required `name`, `owner` (`name` required), `plugins[]` (each needs `name`, `source`). Top-level `description` is allowed. Relative sources must start with `./` and may not contain `..`; they resolve from the marketplace root.
+- Version: set `version` in **either** `plugin.json` or the marketplace entry, not both (`plugin.json` wins and validate warns). Users only receive updates when the version string changes.
+- `claude plugin validate <path> [--strict] [--json]`: exit 0 pass (with or without warnings), 1 fail, 2 unexpected error. Reads only local files.
+- `claude plugin details <name>` exists: component inventory and projected token cost.
+- Claude app / Skills API accept only `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`; any other key is a hard upload error. `compatibility` is a string up to 500 chars. `name`: lowercase letters, numbers, hyphens, ≤ 64 chars. `description` ≤ 1024 chars.
+- Keep SKILL.md under 500 lines; reference supporting files from SKILL.md.
+- Claude app ZIP: the skill directory must be the ZIP's top level (`research-kit/SKILL.md`) and its name must match `name`.
+- Claude app upload path: **Customize > Skills** → **+** → **+ Create skill** → **Upload a skill**. Requires code execution: **Settings > Capabilities** → "Code execution and file creation" (called "Create and edit files" in the updated Settings layout).
+- Skills enabled in the Claude app also load in Claude Code (v2.1.273+) for the same account, under `~/.claude/skills/synced/`; disable with `"syncClaudeAiSkills": false`.
+- `npx skills add` (vercel-labs/skills) reads `.claude-plugin/marketplace.json`/`plugin.json` and falls back to a recursive search when no skills are in standard locations. To be confirmed against the live repo in Phase 7.
+- GitHub Action template: `anthropics/claude-code-action@v1` with `anthropic_api_key`, `actions/checkout@v6`.
+- lychee: `lycheeverse/lychee-action@v2`.
+
+## Deviations
+
+- **`python3` vs `python`.** The plan's commands use `python3`. On Windows `python3` is often a Store alias. Modes and docs say `python3` and note `python`/`py -3` on Windows (in `shared/environments.md`).
+- **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
+
+## Blockers
+
+- None open. (Resolved: project folder was read-only; see *Decisions*.)

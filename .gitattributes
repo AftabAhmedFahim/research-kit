@@ -1,0 +1,5 @@
+# Normalise line endings so install.sh and Python scripts run on macOS/Linux
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
