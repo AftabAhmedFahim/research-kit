@@ -1,0 +1,17 @@
+\documentclass{article}
+\usepackage{graphicx}
+\setlength{\columnsep}{0.25in}
+% 99.9 appears only in a comment and must be ignored
+\begin{document}
+\title{A Fixture Paper}
+\section{Results}
+Our model reaches 87.4 macro-F1 (Table~\ref{tab:main}), up from 85.1 for the baseline~\cite{Sarkar2020Stacked}.
+The gain over three seeds is 2.3 points \citep[see][]{Sarkar2020Stacked,Das2024Colonial}.
+\begin{figure}
+  \includegraphics[width=0.48\linewidth]{figures/a.pdf}
+  \vspace{2.5pt}
+\end{figure}
+Learning rate 2e-5, 3 epochs, 100\% of the data.
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
