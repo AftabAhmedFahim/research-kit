@@ -125,8 +125,9 @@ def build_request(source, query, max_n, yfrom=None, yto=None, env=None):
         params = {"query": query, "limit": max_n, "fields": S2_FIELDS}
         if yfrom or yto:
             params["year"] = f"{yfrom or ''}-{yto or ''}"
-        if env.get("S2_API_KEY"):
-            headers["x-api-key"] = env["S2_API_KEY"]
+        key = env.get("S2_API_KEY") or env.get("SEMANTIC_SCHOLAR_API_KEY")
+        if key:
+            headers["x-api-key"] = key
         return "https://api.semanticscholar.org/graph/v1/paper/search?" + urllib.parse.urlencode(params), headers
     if source == "dblp":
         # DBLP has no server-side year filter in this API; over-fetch and filter locally.
@@ -142,8 +143,8 @@ def parse_arxiv(xml_text):
     out = []
     for e in root.findall(f"{ATOM}entry"):
         title = e.findtext(f"{ATOM}title") or ""
-        if not title.strip() or title.strip() == "Error":
-            continue
+        if not title.strip() or title.strip() == "Error" or "/api/errors" in (e.findtext(f"{ATOM}id") or ""):
+            continue  # arXiv reports query errors as pseudo-entries
         pub = e.findtext(f"{ATOM}published") or ""
         year = int(pub[:4]) if pub[:4].isdigit() else None
         aid = arxiv_id_from(e.findtext(f"{ATOM}id") or "")

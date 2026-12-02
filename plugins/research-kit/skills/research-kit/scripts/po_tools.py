@@ -7,6 +7,7 @@ Usage:
   po_tools.py bib registry.json OUTDIR [--bib refs.bib]       -> OUTDIR/references.bib, citation_map.json
   po_tools.py compile DIR [main.tex]                           latexmk -> main.pdf, prints issues
   po_tools.py gates DIR main.tex experimental_log.md [--page-limit N] [--camera-ready]
+  po_tools.py keys FILE... --bib refs.bib                      cited keys missing from the .bib
   po_tools.py version
 
 Status rule for lookup: title match >= 92 is "verified"; a weaker match (> 70) is
@@ -282,8 +283,7 @@ def gate_text(tex, bibtext, log, page_texts=None, page_limit=None, camera_ready=
     """Pure gate logic on strings; returns the gate result dict."""
     body = re.sub(r"(?<!\\)%.*", "", tex)
     bibkeys = set(k.strip() for k in re.findall(r"@\w+\{([^,]+),", bibtext or ""))
-    cite_re = r"\\(?:[cC]ite[a-z]*|[pP]arencite|[tT]extcite|[aA]utocite|[fF]ootcite)\*?(?:\[[^\]]*\]){0,2}\{([^}]+)\}"
-    cites = set(k.strip() for grp in re.findall(cite_re, body) for k in grp.split(",") if k.strip())
+    cites = set(k.strip() for grp in re.findall(LATEX_CITE_RE, body) for k in grp.split(",") if k.strip())
     log_nums = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", log.replace(",", ""))}
     sec = re.split(r"\\begin\{document\}", body)[-1]
     sec_nolen = re.sub(r"\d*\.?\d+\s*(?:\\(?:line|text|column)width|pt|em|ex|cm|mm|in)\b", " ", sec)
@@ -331,6 +331,33 @@ def gates_exit_code(res):
     return 1 if flagged else 0
 
 
+# ------------------------------------------------------------------ keys
+LATEX_CITE_RE = r"\\(?:[cC]ite[a-z]*|[pP]arencite|[tT]extcite|[aA]utocite|[fF]ootcite)\*?(?:\[[^\]]*\]){0,2}\{([^}]+)\}"
+PANDOC_CITE_RE = r"(?<![\w.@])@([A-Za-z][\w:.-]*[A-Za-z0-9])"
+
+
+def cited_keys(text):
+    """Citation keys used in LaTeX (\\cite..{a,b}) or Markdown/pandoc ([@a; @b]) text."""
+    body = re.sub(r"(?<!\\)%.*", "", text)
+    keys = {k.strip() for grp in re.findall(LATEX_CITE_RE, body) for k in grp.split(",") if k.strip()}
+    for grp in re.findall(r"\[([^\]]*@[^\]]*)\]", text):
+        keys.update(re.findall(PANDOC_CITE_RE, grp))
+    return keys
+
+
+def keys_check(paths, bib_path):
+    bibkeys = set(k.strip() for k in re.findall(r"@\w+\{([^,]+),", _read(bib_path)))
+    used = {}
+    for p in paths:
+        for k in cited_keys(_read(p)):
+            used.setdefault(k, []).append(p)
+    missing = {k: v for k, v in sorted(used.items()) if k not in bibkeys}
+    res = {"bib": bib_path, "keys_cited": len(used), "missing_from_bib": missing,
+           "bib_entries_never_cited": sorted(bibkeys - set(used))}
+    print(json.dumps(res, indent=2, ensure_ascii=False))
+    return res
+
+
 # ------------------------------------------------------------------ CLI
 def build_parser():
     ap = argparse.ArgumentParser(prog="po_tools.py", description=__doc__.split("\n\n")[0],
@@ -358,6 +385,9 @@ def build_parser():
     p.add_argument("--page-limit", type=int)
     p.add_argument("--camera-ready", action="store_true",
                    help="final version: skip the anonymity and review-mode checks")
+    p = sub.add_parser("keys", help="check that every citation key used in FILES exists in a .bib")
+    p.add_argument("files", nargs="+")
+    p.add_argument("--bib", required=True)
     sub.add_parser("version", help="print the version")
     return ap
 
@@ -390,6 +420,8 @@ def main(argv=None):
             return 1 if (res["errors"] or res["undefined_refs_or_cites"] or not res["pdf"]) else 0
         if args.cmd == "gates":
             return gates_exit_code(gates(args.dir, args.main, args.log, args.page_limit, args.camera_ready))
+        if args.cmd == "keys":
+            return 1 if keys_check(args.files, args.bib)["missing_from_bib"] else 0
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as ex:
         print(f"po_tools {args.cmd}: {type(ex).__name__}: {ex}", file=sys.stderr)
         return 2
