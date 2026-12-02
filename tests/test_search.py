@@ -106,6 +106,13 @@ def test_fetch_retries_429_with_retry_after():
     assert waits == [3.0, 4.0] and get.calls == 3
 
 
+def test_fetch_treats_arxiv_rate_exceeded_body_as_429():
+    waits = []
+    get = FakeGet((200, {}, "Rate exceeded."), (200, {}, "<feed/>"))
+    assert s.fetch("arxiv", "https://export.arxiv.org/api/query", {}, get=get, sleep=waits.append) == "<feed/>"
+    assert waits == [2.0]
+
+
 def test_fetch_gives_up_on_persistent_429():
     get = FakeGet(*[(429, {}, "")] * 5)
     with pytest.raises(s.SearchError) as ex:

@@ -247,6 +247,8 @@ def fetch(source, url, headers, get=http_get, sleep=time.sleep, retries=4):
         except (urllib.error.URLError, OSError) as ex:
             reason = getattr(ex, "reason", ex)
             raise SearchError(f"{host} refused or unreachable ({reason})", blocked=True)
+        if status == 200 and body.lstrip()[:40].lower().startswith("rate exceeded"):
+            status = 429  # arXiv sometimes signals throttling with HTTP 200 and a plain-text body
         if status in RETRY_STATUS and attempt < retries:
             ra = str({k.lower(): v for k, v in hdrs.items()}.get("retry-after", ""))
             wait = min(float(ra), 60.0) if ra.replace(".", "", 1).isdigit() else float(2 ** (attempt + 1))
