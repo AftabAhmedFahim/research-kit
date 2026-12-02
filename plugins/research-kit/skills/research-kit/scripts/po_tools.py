@@ -6,7 +6,7 @@ Usage:
   po_tools.py match "<candidate title>" "<found title>"        fuzzy title ratio 0-100
   po_tools.py bib registry.json OUTDIR [--bib refs.bib]       -> OUTDIR/references.bib, citation_map.json
   po_tools.py compile DIR [main.tex]                           latexmk -> main.pdf, prints issues
-  po_tools.py gates DIR main.tex experimental_log.md [--page-limit N]
+  po_tools.py gates DIR main.tex experimental_log.md [--page-limit N] [--camera-ready]
   po_tools.py version
 
 Status rule for lookup: title match >= 92 is "verified"; a weaker match (> 70) is
@@ -258,7 +258,27 @@ def page_limit_status(ref_page, page_limit):
     return f"over: main text runs to page {ref_page}, limit {page_limit}"
 
 
-def gate_text(tex, bibtext, log, page_texts=None, page_limit=None):
+REVIEW_MODE_RULES = (
+    (r"\\iclrfinalcopy\b", "\\iclrfinalcopy builds the de-anonymised camera-ready version"),
+    (r"\\usepackage\[[^\]]*\b(?:final|preprint)\b[^\]]*\]\{(?:neurips|nips)_?\d*\}",
+     "NeurIPS style loaded with [final] or [preprint]: not the anonymous submission build"),
+    (r"\\usepackage\[[^\]]*\baccepted\b[^\]]*\]\{icml\d*\}", "ICML style loaded with [accepted]"),
+    (r"\\usepackage(?:\[(?![^\]]*\breview\b)[^\]]*\])?\{(?:cvpr|iccv|wacv)\}",
+     "CVPR/ICCV style loaded without [review]"),
+    (r"\\usepackage(?:\[(?![^\]]*\breview\b)[^\]]*\])?\{acl\}", "ACL style loaded without [review]"),
+    (r"\\usepackage(?:\[(?![^\]]*\bsubmission\b)[^\]]*\])?\{aaai\d*\}",
+     "AAAI style loaded without [submission]"),
+    (r"\\documentclass(?:\[(?![^\]]*\banonymous\b)[^\]]*\])?\{acmart\}", "acmart without the anonymous option"),
+)
+
+
+def review_mode_flags(tex):
+    """Preamble settings that compile a non-anonymous (camera-ready) build."""
+    pre = re.split(r"\\begin\{document\}", re.sub(r"(?<!\\)%.*", "", tex))[0]
+    return [msg for pat, msg in REVIEW_MODE_RULES if re.search(pat, pre)]
+
+
+def gate_text(tex, bibtext, log, page_texts=None, page_limit=None, camera_ready=False):
     """Pure gate logic on strings; returns the gate result dict."""
     body = re.sub(r"(?<!\\)%.*", "", tex)
     bibkeys = set(k.strip() for k in re.findall(r"@\w+\{([^,]+),", bibtext or ""))
@@ -271,7 +291,9 @@ def gate_text(tex, bibtext, log, page_texts=None, page_limit=None):
     unmatched = sorted(n for n in paper_nums if float(n) not in log_nums)
     anon = re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+|github\.com/[\w-]+|our (?:previous|prior|earlier) work", sec, re.I)
     res = {"cite_keys_missing_from_bib": sorted(cites - bibkeys), "bib_entries_never_cited": len(bibkeys - cites),
-           "decimals_not_found_in_log": unmatched, "anonymity_flags": sorted(set(anon))}
+           "decimals_not_found_in_log": unmatched,
+           "anonymity_flags": [] if camera_ready else sorted(set(anon)),
+           "review_mode_flags": [] if camera_ready else review_mode_flags(tex)}
     if page_texts is not None:
         ref_page = references_start_page(page_texts)
         res["pages_total"], res["references_start_page"] = len([p for p in page_texts if p.strip()]), ref_page
@@ -280,7 +302,7 @@ def gate_text(tex, bibtext, log, page_texts=None, page_limit=None):
     return res
 
 
-def gates(d, main, log_path, page_limit=None):
+def gates(d, main, log_path, page_limit=None, camera_ready=False):
     tex = _read(os.path.join(d, main))
     bibp = os.path.join(d, "references.bib")
     bibtext = _read(bibp) if os.path.exists(bibp) else ""
@@ -296,7 +318,7 @@ def gates(d, main, log_path, page_limit=None):
             notes.append("pdftotext not found: page-limit check skipped")
     elif page_limit:
         notes.append("no compiled PDF: page-limit check skipped")
-    res = gate_text(tex, bibtext, log, page_texts, page_limit)
+    res = gate_text(tex, bibtext, log, page_texts, page_limit, camera_ready)
     if notes:
         res["notes"] = notes
     print(json.dumps(res, indent=2, ensure_ascii=False))
@@ -305,7 +327,7 @@ def gates(d, main, log_path, page_limit=None):
 
 def gates_exit_code(res):
     flagged = (res["cite_keys_missing_from_bib"] or res["decimals_not_found_in_log"] or res["anonymity_flags"]
-               or res.get("page_limit_status", "ok") != "ok")
+               or res.get("review_mode_flags") or res.get("page_limit_status", "ok") != "ok")
     return 1 if flagged else 0
 
 
@@ -334,6 +356,8 @@ def build_parser():
     p.add_argument("main")
     p.add_argument("log", metavar="experimental_log.md")
     p.add_argument("--page-limit", type=int)
+    p.add_argument("--camera-ready", action="store_true",
+                   help="final version: skip the anonymity and review-mode checks")
     sub.add_parser("version", help="print the version")
     return ap
 
@@ -365,7 +389,7 @@ def main(argv=None):
             res = compile_tex(args.dir, args.main)
             return 1 if (res["errors"] or res["undefined_refs_or_cites"] or not res["pdf"]) else 0
         if args.cmd == "gates":
-            return gates_exit_code(gates(args.dir, args.main, args.log, args.page_limit))
+            return gates_exit_code(gates(args.dir, args.main, args.log, args.page_limit, args.camera_ready))
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as ex:
         print(f"po_tools {args.cmd}: {type(ex).__name__}: {ex}", file=sys.stderr)
         return 2

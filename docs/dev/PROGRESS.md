@@ -62,7 +62,7 @@ Resuming? Continue from the first unchecked task below.
 
 **Phase 5: Installers and release automation**
 - [ ] 5.0 Apply `docs/dev/FEEDBACK.md`
-- [ ] 5.1 `tools/build_zip.py`
+- [x] 5.1 `tools/build_zip.py`
 - [ ] 5.2 `install.sh`
 - [ ] 5.3 `install.ps1`
 - [ ] 5.4 `release.yml`, `upstream-watch.yml`, `dependabot.yml`
