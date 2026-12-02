@@ -4,7 +4,7 @@
 Usage:
   po_tools.py lookup "<title>" [--year Y] [--cutoff YYYY-MM]  Crossref + arXiv, prints JSON
   po_tools.py match "<candidate title>" "<found title>"        fuzzy title ratio 0-100
-  po_tools.py bib registry.json OUTDIR                         -> OUTDIR/references.bib, citation_map.json
+  po_tools.py bib registry.json OUTDIR [--bib refs.bib]       -> OUTDIR/references.bib, citation_map.json
   po_tools.py compile DIR [main.tex]                           latexmk -> main.pdf, prints issues
   po_tools.py gates DIR main.tex experimental_log.md [--page-limit N]
   po_tools.py version
@@ -211,14 +211,14 @@ def bib_entries(papers):
     return entries, cmap
 
 
-def bib(registry_path, outdir):
+def bib(registry_path, outdir, bib_name="references.bib"):
     papers = json.loads(_read(registry_path))
     entries, cmap = bib_entries(papers)
     os.makedirs(outdir, exist_ok=True)
-    _write(os.path.join(outdir, "references.bib"), "\n\n".join(entries) + "\n")
+    _write(os.path.join(outdir, bib_name), "\n\n".join(entries) + "\n")
     _write(os.path.join(outdir, "citation_map.json"), json.dumps(cmap, indent=2, ensure_ascii=False) + "\n")
     _write(registry_path, json.dumps(papers, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(entries)} entries -> {outdir}/references.bib, citation_map.json")
+    print(f"{len(entries)} entries -> {outdir}/{bib_name}, citation_map.json")
     return len(entries)
 
 
@@ -324,6 +324,8 @@ def build_parser():
     p = sub.add_parser("bib", help="registry.json -> references.bib + citation_map.json")
     p.add_argument("registry")
     p.add_argument("outdir")
+    p.add_argument("--bib", default="references.bib", metavar="NAME",
+                   help="BibTeX file name inside OUTDIR (default references.bib)")
     p = sub.add_parser("compile", help="run latexmk and summarise errors")
     p.add_argument("dir")
     p.add_argument("main", nargs="?", default="main.tex")
@@ -357,7 +359,7 @@ def main(argv=None):
         return lookup_exit_code(res)
     try:
         if args.cmd == "bib":
-            bib(args.registry, args.outdir)
+            bib(args.registry, args.outdir, args.bib)
             return 0
         if args.cmd == "compile":
             res = compile_tex(args.dir, args.main)

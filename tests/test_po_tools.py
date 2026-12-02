@@ -208,3 +208,10 @@ def test_cli_compile_without_latexmk(tmp_path, monkeypatch):
 def test_match_cli(capsys):
     assert po.main(["match", "A B C", "a b c"]) == 0
     assert capsys.readouterr().out.strip() == "100"
+
+
+def test_bib_custom_file_name(tmp_path):
+    reg = tmp_path / "registry.json"
+    reg.write_text(json.dumps([{"title": "T", "authors": ["A B"], "year": 2020, "venue": "ACL"}]), encoding="utf-8")
+    assert po.main(["bib", str(reg), str(tmp_path), "--bib", "refs.bib"]) == 0
+    assert (tmp_path / "refs.bib").exists() and not (tmp_path / "references.bib").exists()
