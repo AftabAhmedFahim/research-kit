@@ -24,8 +24,8 @@ Resuming? Continue from the first unchecked task below.
 
 **Phase 2: Upstream intake**
 - [x] 2.1 Shallow-clone every §3.1 repo into `.upstream/`; record SHAs
-- [ ] 2.2 Confirm licenses at those SHAs; copy license texts; fill `UPSTREAM.lock.json`
-- [ ] 2.3 Write `docs/dev/sources.md` for all 12 modes
+- [x] 2.2 Confirm licenses at those SHAs; copy license texts; fill `UPSTREAM.lock.json`
+- [x] 2.3 Write `docs/dev/sources.md` for all 12 modes
 
 **Phase 3: Core and pilot modes**
 - [x] 3.1 `shared/*.md` (grounding, workspace, citations, environments, interop, venues)
@@ -135,6 +135,9 @@ Resuming? Continue from the first unchecked task below.
 - **po_tools.py vs the seed.** Behaviour kept, with these fixes: (1) all file I/O is UTF-8 (the seed used the platform default, which crashes on non-ASCII author names on Windows); (2) the gate's citation regex now sees `\citep[a][b]{..}` with two optional arguments and natbib/biblatex variants (`\citealp`, `\textcite`, `\parencite`...), which the seed silently skipped; (3) explicit `citation_key`s are reserved before generating new keys, so a generated key can't collide with a later explicit one; (4) missing `latexmk`/`pdftotext` give a clear message instead of a traceback; (5) the User-Agent names research-kit and takes an optional `RESEARCH_KIT_MAILTO` instead of the seed's placeholder `anonymous@example.com`; (6) argparse CLI with `--help`, `version`, and exit codes 0/1/2.
 - **Search sources reachable from the build machine (2026-12-02).** OpenAlex and Crossref answer. `export.arxiv.org` returns 403 (CDN-level block for this network), dblp.org serves an Anubis bot-check page to every non-browser client, and Semantic Scholar returns 429 without an API key. `search.py` reports each as a one-line "cannot reach … fall back to the web search tool" and logs the failure. Fixtures for arXiv, S2 and DBLP were therefore constructed from the documented schemas (see `tests/fixtures/README.md`); OpenAlex and Crossref fixtures are live recordings. The bot check is never bypassed.
 - **OpenAlex keys.** OpenAlex now meters keyless requests against a shared daily budget. `search.py` reads `OPENALEX_API_KEY` if set. The API's response notice invites agents to register a key with the user's email; the kit never does that on the user's behalf.
+- **Upstream intake by subagents.** Phase 2.3 used four read-only background subagents (one per group of three modes), as plan §0.8 allows; each checked per-skill licenses and wrote notes that were merged into `docs/dev/sources.md`. Licensing exclusions found during intake are listed at the top of sources.md (ARIS paper-write/plan/figure credit ARS; part of an ARIS citation file is adapted from Anthropic's Claude Science skill; Ar9av's autorater prompt wording is a verbatim paper appendix; claude-scholar nature-polishing has no usable license).
+- **`hf-llm-trainer` does not exist** in huggingface/skills at the pinned SHA; `trl-training` is used for `experiment` instead.
+- **Venue templates default to camera-ready.** The paper-orchestra CVPR template loads `cvpr` without `[review]` (non-anonymous), and other vendored kits ship `[final]`. `po_tools.py gates` gained a preamble review-mode check and a `--camera-ready` switch; the seed's anonymity regex only scanned the body.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
 
 ## Blockers
