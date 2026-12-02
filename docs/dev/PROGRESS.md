@@ -15,10 +15,10 @@ Resuming? Continue from the first unchecked task below.
 - [x] 0.5 Create PROGRESS.md with every task
 
 **Phase 1: Scaffold and remote**
-- [ ] 1.1 Layout, LICENSE, .gitignore, .gitattributes
-- [ ] 1.2 Manifests (`marketplace.json`, `plugin.json`) and a stub router
-- [ ] 1.3 Validator skeleton and CI skeleton
-- [ ] 1.4 `claude plugin validate .` passes locally
+- [x] 1.1 Layout, LICENSE, .gitignore, .gitattributes
+- [x] 1.2 Manifests (`marketplace.json`, `plugin.json`) and a stub router
+- [x] 1.3 Validator skeleton and CI skeleton
+- [x] 1.4 `claude plugin validate .` passes locally
 - [ ] 1.5 Create the private GitHub repo, push, add topics
 - [ ] 1.6 CI green on main
 
@@ -128,6 +128,8 @@ Resuming? Continue from the first unchecked task below.
 ## Deviations
 
 - **`python3` vs `python`.** The plan's commands use `python3`. On Windows `python3` is often a Store alias. Modes and docs say `python3` and note `python`/`py -3` on Windows (in `shared/environments.md`).
+- **`claude plugin validate` in CI.** [VERIFY §10.3] It runs without a login: validated with an empty `CLAUDE_CONFIG_DIR` and no API key (exit 0). It stays in CI, installed from npm `@anthropic-ai/claude-code`.
+- **Action versions.** The docs' @claude template uses `actions/checkout@v6`; the latest majors on 2026-12-02 are checkout v7, setup-python v7, setup-node v7. Workflows use the latest majors; dependabot keeps them current.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
 
 ## Blockers
