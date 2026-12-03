@@ -23,7 +23,8 @@ research/
   experiments/           plan.md, configs/, scripts/, analysis/                                 (experiment)
   figures/               final figures (vector PDF + PNG preview), plan.md, info.json           (figures)
   figures_src/           one script per figure                                                  (figures)
-  paper/                 the LaTeX project (main.tex, references.bib copy, figures/)            (write)
+  paper/                 the LaTeX project (main.tex, references.bib copy, figures/,            (write / revise)
+                         main_v<N>.tex and main_pre_revision_v<N>.tex snapshots)
   reviews/
     review_vN.json       simulated review, round N                                              (review)
     fixes_vN.md          prioritized fix list for review N                                      (review)
@@ -32,6 +33,7 @@ research/
     points.json          atomic review points with class and status                             (revise)
     revision_plan.md     what will change, where, and why                                       (revise)
     rebuttal.md          point-by-point response                                                (revise)
+    rebuttal_pdf/        LaTeX for venues that want a one-page PDF rebuttal                     (revise)
     worklog.json         one entry per round of any mode that edits the paper                   (write / review / revise / cite / polish)
   polish/                <stem>.proposed.<ext>, <stem>.diff, <stem>.changes.md                  (polish)
   datasets/<name>/       datasheet.md guidelines.md splits.md card.md                           (dataset)
@@ -81,4 +83,4 @@ research/
 - Failures / anomalies:
 ```
 
-**`reviews/review_vN.json`**: the fields in `modes/review.md`. `reviews/worklog.json` is a list of `{round, date, mode, addressed, actions_taken, scores_before, scores_after, decision}`.
+**`reviews/review_vN.json`**: the fields in `modes/review.md`. `reviews/worklog.json` is a list of `{round, date, mode, addressed, actions_taken, scores_before, scores_after, decision}`; a mode may add its own fields (e.g. `form_url`, `plan_approved`, `commitments`), and readers ignore fields they don't know.
