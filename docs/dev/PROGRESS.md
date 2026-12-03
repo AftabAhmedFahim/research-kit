@@ -61,12 +61,12 @@ Resuming? Continue from the first unchecked task below.
 ### Session 3: Ship
 
 **Phase 5: Installers and release automation**
-- [ ] 5.0 Apply `docs/dev/FEEDBACK.md`
+- [x] 5.0 Apply `docs/dev/FEEDBACK.md`
 - [x] 5.1 `tools/build_zip.py`
-- [ ] 5.2 `install.sh`
-- [ ] 5.3 `install.ps1`
-- [ ] 5.4 `release.yml`, `upstream-watch.yml`, `dependabot.yml`
-- [ ] 5.5 Installer tests in a temporary HOME from a local ZIP; ZIP top-level folder verified
+- [x] 5.2 `install.sh`
+- [x] 5.3 `install.ps1`
+- [x] 5.4 `release.yml`, `upstream-watch.yml`, `dependabot.yml`
+- [x] 5.5 Installer tests in a temporary HOME from a local ZIP; ZIP top-level folder verified
 
 **Phase 6: Documentation**
 - [ ] 6.1 README.md
@@ -140,6 +140,9 @@ Resuming? Continue from the first unchecked task below.
 - **Venue templates default to camera-ready.** The paper-orchestra CVPR template loads `cvpr` without `[review]` (non-anonymous), and other vendored kits ship `[final]`. `po_tools.py gates` gained a preamble review-mode check and a `--camera-ready` switch; the seed's anonymity regex only scanned the body.
 - **Command shortcuts.** `commands/<mode>.md` carry `description`, `argument-hint` and also `disable-model-invocation: true` (the docs say command files accept skill frontmatter): the 12 shortcuts are for users to type, while natural-language requests go through the router skill. Bodies use `${CLAUDE_PLUGIN_ROOT}` (substituted in command bodies) to point at the exact mode file.
 - **`claude plugin details` counts commands as skills.** [VERIFY §9] Current Claude Code merges commands into skills, so `plugin details research-kit` shows "Skills (13)" (the skill + 12 commands), ~541 always-on tokens. `claude plugin validate ./plugins/research-kit` lists them as `skills: research-kit:research-kit` plus 12 `commands: research-kit:<mode>`, which is the plan's "1 skill and 12 commands".
+- **Order (Phase 5 before Phase 4 finished).** The installers and release automation were built while background subagents drafted the Phase 4 modes; they share no files. 5.0 (FEEDBACK) had no notes.
+- **Installer extras.** Both installers accept `--from-dir`/`-FromDir` (a folder with `research-kit.zip` + `SHA256SUMS`) for offline installs and tests, and `RESEARCH_KIT_RELEASES_URL` to point at a mirror; `install.ps1` also reads its options from `RESEARCH_KIT_*` environment variables because `irm | iex` can't pass parameters, and `RESEARCH_KIT_HOME` overrides the home folder for tests. The ZIP also carries LICENSE.txt, NOTICE.md and the upstream license texts (Apache-2.0 redistribution needs the license text, not a link).
+- **CI installer matrix.** Installer tests run on ubuntu, macos and windows runners (bash and PowerShell), plus shellcheck and an offline lychee link check.
 - **SYNTHETIC mark on JSON.** JSON can't carry a header line, and `registry.json` must stay a plain list for `po_tools.py bib`. The validator accepts a `.json` file under `examples/` when a README.md in its folder or an ancestor starts with the mark. Every other file carries the mark in its first lines.
 - **Survey dry run fixes (2026-12-03).** The dry run found four bugs (arXiv stopwords, a Crossref title-search miss, a 92-rounding prefix near-miss, accent-stripped keys); all fixed with tests. `po_tools.py lookup` gained `--doi`, prefix demotion to `check` and a `conflict` note. These only ever demote or add evidence; the seed's >= 92 / `check` rule is unchanged. Details in docs/TESTING.md section 2.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
