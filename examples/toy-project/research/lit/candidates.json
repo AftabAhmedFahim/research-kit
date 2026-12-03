@@ -1,0 +1,2160 @@
+[
+ {
+  "title": "BnSentMix: A Diverse Bengali-English Code-Mixed Dataset for Sentiment Analysis",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2408.08964",
+   "arxiv": "2408.08964",
+   "s2": null,
+   "openalex": "W4402502921"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q1",
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: Bengali-English code-mixed sentiment dataset (romanised input, our setting)",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Sentiment analysis in Bengali via transfer learning using multi-lingual BERT",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2012.07538",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: Bengali sentiment via multilingual BERT transfer, direct baseline family",
+  "status": "verified",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "BAN-ABSA: An Aspect-Based Sentiment Analysis dataset for Bengali and it's baseline evaluation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2012.00288",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: Bengali aspect-based sentiment dataset and baselines",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "The \"Colonial Impulse\" of Natural Language Processing: An Audit of Bengali Sentiment Analysis Tools and Their Identity-based Biases",
+  "year": 2024,
+  "venue": "CHI Conference on Human Factors in Computing Systems",
+  "ids": {
+   "doi": "10.1145/3613904.3642669",
+   "arxiv": "2401.10535",
+   "s2": null,
+   "openalex": "W4396832273"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: audit of Bengali sentiment tools and their biases, motivates careful evaluation",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Hindi/Bengali Sentiment Analysis Using Transfer Learning and Joint Dual Input Learning with Self Attention",
+  "year": 2022,
+  "venue": "BOHR International Journal of Computer Science",
+  "ids": {
+   "doi": "10.54646/bijcs.2022.05",
+   "arxiv": "2202.05457",
+   "s2": null,
+   "openalex": "W4221150804"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Enhancing Sentiment Analysis in Bengali Texts: A Hybrid Approach Using Lexicon-Based Algorithm and Pretrained Language Model Bangla-BERT",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2411.19584",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1",
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Milestones in Bengali Sentiment Analysis leveraging Transformer-models: Fundamentals, Challenges and Future Directions",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2401.07847",
+   "arxiv": "2401.07847",
+   "s2": null,
+   "openalex": "W4390962457"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: overview of transformer models for Bengali sentiment analysis",
+  "status": "verified",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Sentiment Polarity Detection on Bengali Book Reviews Using Multinomial Naive Bayes",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2007.02758",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Explainable Multimodal Sentiment Analysis on Bengali Memes",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2401.09446",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: multimodal (memes), out of scope",
+  "status": null
+ },
+ {
+  "title": "Classification Benchmarks for Under-resourced Bengali Language based on Multichannel Convolutional-LSTM Network",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2004.07807",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: Bengali text classification benchmarks for an under-resourced language",
+  "status": "verified",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Hybrid Quantum-Classical Machine Learning for Sentiment Analysis",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2310.10672",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: quantum ML, off-topic",
+  "status": null
+ },
+ {
+  "title": "BenLLMEval: A Comprehensive Evaluation into the Potentials and Pitfalls of Large Language Models on Bengali NLP",
+  "year": 2023,
+  "venue": "Language Resources and Evaluation Conference (LREC)",
+  "ids": {
+   "doi": "10.63317/5i2sb9uio9fs",
+   "arxiv": "2309.13173",
+   "s2": null,
+   "openalex": "W7131778293"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q1",
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: evaluation of LLMs on Bengali NLP tasks including sentiment",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "A Stacked Ensemble Approach to Bengali Sentiment Analysis",
+  "year": 2020,
+  "venue": "Lecture notes in computer science",
+  "ids": {
+   "doi": "10.1007/978-3-030-44689-5_10",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3015243600"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Bengali Sentiment Analysis of E-commerce Product Reviews using K-Nearest Neighbors",
+  "year": 2021,
+  "venue": "International Conference on Information and Communication Technology for Sustainable Development (ICICT4SD)",
+  "ids": {
+   "doi": "10.1109/icict4sd50815.2021.9396910",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3158650575"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Advancing Bengali Sentiment Analysis: A Benchmark Study with ELMo and XLNet Architecture",
+  "year": 2025,
+  "venue": "International Journal of Computer Applications",
+  "ids": {
+   "doi": "10.5120/ijca2025925755",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4414497831"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Critical Analysis of BERT and LSTM Model for Bengali Sentiment Analysis Across Varied Datasets",
+  "year": 2023,
+  "venue": "International Conference on Computational Intelligence and Communication Networks (CICN)",
+  "ids": {
+   "doi": "10.1109/cicn59264.2023.10402353",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4391342885"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: BERT vs LSTM for Bengali sentiment across datasets",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "Enhancing Bengali Sentiment Analysis: An Insightful Study of Bengali and English VADER",
+  "year": 2025,
+  "venue": "Lecture notes in networks and systems",
+  "ids": {
+   "doi": "10.1007/978-981-96-2721-9_28",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4412634690"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Optimizing Bengali Sentiment Analysis: A Comparison of Countvectorizer and TF-IDF with Machine Learning",
+  "year": 2025,
+  "venue": "International Conference on Electrical, Computer and Communication Engineering",
+  "ids": {
+   "doi": "10.1109/ecce64574.2025.11013476",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4410853605"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Addressing Class Imbalance in Bengali Sentiment Analysis: A Comparative Study of BanglaBERT and Multilingual BERT",
+  "year": 2025,
+  "venue": "International Conference on Electrical, Computer and Communication Engineering",
+  "ids": {
+   "doi": "10.1109/ecce64574.2025.11013469",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4410853436"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q1"
+  ],
+  "decision": "keep",
+  "reason": "keep: class imbalance in Bengali sentiment with BanglaBERT (our data is imbalanced)",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "A Review of Bangla Natural Language Processing Tasks and the Utility of Transformer Models",
+  "year": 2021,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2107.03844",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "keep",
+  "reason": "keep: review of Bangla NLP tasks and transformer models",
+  "status": "verified",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Transformer-based Text Classification on Unified Bangla Multi-class Emotion Corpus",
+  "year": 2022,
+  "venue": "Research Square",
+  "ids": {
+   "doi": "10.21203/rs.3.rs-3051650/v1",
+   "arxiv": "2210.06405",
+   "s2": null,
+   "openalex": "W4380624657"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: Research Square preprint on emotion, not sentiment; budget",
+  "status": null
+ },
+ {
+  "title": "Bangla Text Classification using Transformers",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2011.04446",
+   "arxiv": "2011.04446",
+   "s2": null,
+   "openalex": "W3100191693"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "keep",
+  "reason": "keep: transformers for Bangla text classification",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "RSM-NLP at BLP-2023 Task 2: Bangla Sentiment Analysis using Weighted and Majority Voted Fine-Tuned Transformers",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2310.14261",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "keep",
+  "reason": "keep: shared-task system for Bangla sentiment (BLP-2023)",
+  "status": "verified",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Bangla Grammatical Error Detection Leveraging Transformer-based Token Classification",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2411.08344",
+   "arxiv": "2411.08344",
+   "s2": null,
+   "openalex": "W4404407390"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: grammatical error detection, not classification of sentiment",
+  "status": null
+ },
+ {
+  "title": "BanglaMM-Disaster: A Multimodal Transformer-Based Deep Learning Framework for Multiclass Disaster Classification in Bangla",
+  "year": 2025,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2511.21364",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: multimodal disaster classification, out of scope",
+  "status": null
+ },
+ {
+  "title": "BN-HTRd: A Benchmark Dataset for Document Level Offline Bangla Handwritten Text Recognition (HTR) and Line Segmentation",
+  "year": 2022,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2206.08977",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: handwriting recognition (images), out of scope",
+  "status": null
+ },
+ {
+  "title": "Fine-Tuning Video Transformers for Word-Level Bangla Sign Language: A Comparative Analysis for Classification Tasks",
+  "year": 2025,
+  "venue": "PLOS ONE, Vol. 21, No. 5, e0341909, 2026",
+  "ids": {
+   "doi": "10.1371/journal.pone.0341909",
+   "arxiv": "2506.04367",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: sign-language video, out of scope",
+  "status": null
+ },
+ {
+  "title": "BanTH: A Multi-label Hate Speech Detection Dataset for Transliterated Bangla",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2410.13281",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "keep",
+  "reason": "keep: classification of transliterated (romanised) Bangla",
+  "status": "verified",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Hybrid Machine Learning Model for Detecting Bangla Smishing Text Using BERT and Character-Level CNN",
+  "year": 2025,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.1109/icece64886.2024.11024872",
+   "arxiv": "2502.01518",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: smishing detection, different task",
+  "status": null
+ },
+ {
+  "title": "destroR: A Benchmark and Adversarial-Training Defense for Bangla Transfer Models under Meaning-Preserving Attacks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2511.11309",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: adversarial robustness, off-topic",
+  "status": null
+ },
+ {
+  "title": "Analyzing TF-IDF and BERT Approach for Bangla Text Classification Using Transformer-Based Embedding for Newspaper Sentiment Classification",
+  "year": 2025,
+  "venue": "Lecture notes in networks and systems",
+  "ids": {
+   "doi": "10.1007/978-981-97-8093-8_26",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4410729210"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Exploring MuRIL for Emotion Detection in Bangla Text: A Transformer-Driven Methodology for Enhancing Multilingual Emotion Classification",
+  "year": 2025,
+  "venue": "IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON)",
+  "ids": {
+   "doi": "10.1109/raaicon69033.2025.11502346",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W7160516344"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Transformer-Based Sentiment Analysis for classification of non-depressive and suicidal thought from Bangla Text",
+  "year": 2025,
+  "venue": "International Journal of Research in Business and Social Science (2147-4478)",
+  "ids": {
+   "doi": "10.20525/ijrbs.v14i5.4274",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4413232383"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: mental-health classification, different task",
+  "status": null
+ },
+ {
+  "title": "Bangla Documents Classification using Transformer Based Deep Learning Models",
+  "year": 2020,
+  "venue": "International Conference on Sustainable Technologies for Industry 5.0 (STI)",
+  "ids": {
+   "doi": "10.1109/sti50764.2020.9350394",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3135333952"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Technical Domain Classification of Bangla Text using BERT",
+  "year": 2021,
+  "venue": "AIJR Proceedings",
+  "ids": {
+   "doi": "10.21467/proceedings.115.16",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3173429977"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Analyzing Sentiments in eLearning: A Comparative Study of Bangla and Romanized Bangla Text Using Transformers",
+  "year": 2024,
+  "venue": "IEEE Access",
+  "ids": {
+   "doi": "10.1109/access.2024.3419024",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4399995119"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2",
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: sentiment on Bangla vs romanised Bangla text",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "Bangla-BERT: Transformer-Based Efficient Model for Transfer Learning and Language Understanding",
+  "year": 2022,
+  "venue": "IEEE Access",
+  "ids": {
+   "doi": "10.1109/access.2022.3197662",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4290714600"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q2"
+  ],
+  "decision": "keep",
+  "reason": "keep: Bangla-specific BERT model",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "Parameter-Efficient Language Model Tuning with Active Learning in Low-Resource Settings",
+  "year": 2023,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2023.emnlp-main.307",
+   "arxiv": "2305.14576",
+   "s2": null,
+   "openalex": "W4389523967"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: parameter-efficient tuning in low-resource settings",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Leveraging Parameter Efficient Training Methods for Low Resource Text Classification: A Case Study in Marathi",
+  "year": 2024,
+  "venue": "IEEE International Conference for Convergence in Technology (I2CT)",
+  "ids": {
+   "doi": "10.1109/i2ct61223.2024.10543946",
+   "arxiv": "2408.03172",
+   "s2": null,
+   "openalex": "W4399485563"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: parameter-efficient training for low-resource text classification",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Fine-Tuning Causal LLMs for Text Classification: Embedding-Based vs. Instruction-Based Approaches",
+  "year": 2025,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2512.12677",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: causal LLM classification, outside the encoder + adapter scope",
+  "status": null
+ },
+ {
+  "title": "Enhancing Low-Resource LLMs Classification with PEFT and Synthetic Data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2404.02422",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "SVFit: Parameter-Efficient Fine-Tuning of Large Pre-Trained Models Using Singular Values",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2409.05926",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Token-Level Graphs for Short Text Classification",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2412.12754",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: graph-based short-text classification, off-topic",
+  "status": null
+ },
+ {
+  "title": "Small Models, Big Impact: Efficient Corpus and Graph-Based Adaptation of Small Multilingual Language Models for Low-Resource Languages",
+  "year": 2025,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2502.10140",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning",
+  "year": 2022,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2204.06487",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: adapting pretrained LMs to low-resource languages (African languages)",
+  "status": "verified",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-tuned LLM with Quantization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2411.06581",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: federated LoRA, off-topic",
+  "status": null
+ },
+ {
+  "title": "Masakhane-Afrisenti at SemEval-2023 Task 12: Sentiment Analysis using Afro-centric Language Models and Adapters for Low-resource African Languages",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2304.06459",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: low-resource sentiment with language-specific models (SemEval-2023 Task 12)",
+  "status": "verified",
+  "verified_by": [
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "The Impact of LoRA Adapters on LLMs for Clinical Text Classification Under Computational and Data Constraints",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.1109/access.2025.3582037",
+   "arxiv": "2407.19299",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Extending LLMs to New Languages: A Case Study of Llama and Persian Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2412.13375",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: language extension of a generative LLM, off-topic",
+  "status": null
+ },
+ {
+  "title": "Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT",
+  "year": 2025,
+  "venue": "Frontiers in Big Data",
+  "ids": {
+   "doi": "10.3389/fdata.2025.1677331",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4416894531"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: comparative study of LoRA-style PEFT for low-resource text classification",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey",
+  "year": 2024,
+  "venue": "Transactions on machine learning research",
+  "ids": {
+   "doi": "10.48550/arxiv.2403.14608",
+   "arxiv": "2403.14608",
+   "s2": null,
+   "openalex": "W4393138529"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: survey of parameter-efficient fine-tuning",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "DyMoE: Dynamic Mixture of Experts for Parameter-Efficient Fine-Tuning in Low-Resource Languages",
+  "year": 2025,
+  "venue": "International Conference on Software, Systems and Information Technology (SSITCON)",
+  "ids": {
+   "doi": "10.1109/ssitcon66133.2025.11342018",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W7125584987"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "LoRA-Based Efficient Fine-Tuning of Transformer Models for Short Text Classification",
+  "year": 2025,
+  "venue": "Lecture notes in computer science",
+  "ids": {
+   "doi": "10.1007/978-981-95-3808-9_13",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4415565741"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "LoRAPrune: Structured Pruning Meets Low-Rank Parameter-Efficient Fine-Tuning",
+  "year": 2024,
+  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+  "ids": {
+   "doi": "10.18653/v1/2024.findings-acl.178",
+   "arxiv": "2305.18403",
+   "s2": null,
+   "openalex": "W4402670757"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: pruning, off-topic",
+  "status": null
+ },
+ {
+  "title": "Parameter-Efficient Fine-Tuning with Discrete Fourier Transform",
+  "year": 2024,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2405.03003",
+   "arxiv": "2405.03003",
+   "s2": null,
+   "openalex": "W4396718757"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Parameter-efficient fine-tuning of large-scale pre-trained language models",
+  "year": 2023,
+  "venue": "Nature Machine Intelligence",
+  "ids": {
+   "doi": "10.1038/s42256-023-00626-4",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4322766882"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "keep",
+  "reason": "keep: parameter-efficient fine-tuning of large pretrained LMs (delta tuning)",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi"
+  ]
+ },
+ {
+  "title": "AgglutiFiT: Efficient Low-Resource Agglutinative Language Model Fine-Tuning",
+  "year": 2020,
+  "venue": "IEEE Access",
+  "ids": {
+   "doi": "10.1109/access.2020.3015854",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3048717973"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Parameter-Efficient Fine-Tuning of LLaMA for the Clinical Domain",
+  "year": 2024,
+  "venue": "Clinical Natural Language Processing Workshop (ClinicalNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2024.clinicalnlp-1.9",
+   "arxiv": "2307.03042",
+   "s2": null,
+   "openalex": "W4401043314"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "One-for-All: Generalized LoRA for Parameter-Efficient Fine-tuning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2306.07967",
+   "arxiv": "2306.07967",
+   "s2": null,
+   "openalex": "W4380715573"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q3"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Modeling Romanized Hindi and Bengali: Dataset Creation and Multilingual LLM Integration",
+  "year": 2025,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ids": {
+   "doi": "10.1109/bigdata66926.2025.11401059",
+   "arxiv": "2511.22769",
+   "s2": null,
+   "openalex": "W7134191562"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: romanised Hindi and Bengali dataset and multilingual LLMs",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "BanglaTLit: A Benchmark Dataset for Back-Transliteration of Romanized Bangla",
+  "year": 2024,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2024.findings-emnlp.859",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4404781071"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: back-transliteration of romanised Bangla (normalisation front-end)",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "Evaluating Transformer-Based Models for Bengali Political Sentiment Analysis",
+  "year": 2025,
+  "venue": "HAL",
+  "ids": {
+   "doi": null,
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4416288984"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "A Multilingual Intelligent System for Objectionable Text Recognition Utilizing an Explainable AI-Supported Deep Learning Model on Bengali, Bengali Transliteration, and English Embedded Text",
+  "year": 2024,
+  "venue": "Research Square",
+  "ids": {
+   "doi": "10.21203/rs.3.rs-4193833/v1",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4393860323"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: Research Square preprint, objectionable-text detection",
+  "status": null
+ },
+ {
+  "title": "A Dynamic Strategy for Classifying Sentiment From Bengali Text by Utilizing Word2vector Model",
+  "year": 2022,
+  "venue": "Journal of Information Technology Research",
+  "ids": {
+   "doi": "10.4018/jitr.299919",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4220799641"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Identifying vulgarity in Bengali social media textual content",
+  "year": 2021,
+  "venue": "PeerJ Computer Science",
+  "ids": {
+   "doi": "10.7717/peerj-cs.665",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W3205434275"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: vulgarity detection, different task",
+  "status": null
+ },
+ {
+  "title": "Enhancing Intent Recognition for Mixed Script Queries Using Roman Transliteration",
+  "year": 2025,
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "ids": {
+   "doi": "10.14569/ijacsa.2025.0160759",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4412996462"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: intent recognition, different task",
+  "status": null
+ },
+ {
+  "title": "Bengali fake reviews: A benchmark dataset and detection system",
+  "year": 2024,
+  "venue": "Neurocomputing",
+  "ids": {
+   "doi": "10.1016/j.neucom.2024.127732",
+   "arxiv": "2308.01987",
+   "s2": null,
+   "openalex": "W4396520524"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Sentiment Analysis of Transliterated Hindi and Marathi Using Lexicon-Enriched Transformer Models",
+  "year": 2025,
+  "venue": "International Journal of Environmental Sciences",
+  "ids": {
+   "doi": "10.64252/atdz1d85",
+   "arxiv": null,
+   "s2": null,
+   "openalex": "W4411766590"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "Q4"
+  ],
+  "decision": "keep",
+  "reason": "keep: sentiment on transliterated Hindi/Marathi, closest analogue for romanised input",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref"
+  ]
+ },
+ {
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "year": 2021,
+  "venue": "International Conference on Learning Representations",
+  "ids": {
+   "doi": "10.48550/arxiv.2106.09685",
+   "arxiv": "2106.09685",
+   "s2": null,
+   "openalex": "W3168867926"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "keep",
+  "reason": "keep (seminal): LoRA, the adaptation method the toy project uses",
+  "status": "verified",
+  "verified_by": [
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Sparse Low-rank Adaptation of Pre-trained Language Models",
+  "year": 2023,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2023.emnlp-main.252",
+   "arxiv": "2311.11696",
+   "s2": null,
+   "openalex": "W4389524340"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2309.14717",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: quantised LoRA, off-topic",
+  "status": null
+ },
+ {
+  "title": "Low-rank Adaptation of Large Language Model Rescoring for Parameter-Efficient Speech Recognition",
+  "year": 2023,
+  "venue": "Proc. IEEE ASRU Workshop, Dec. 2023",
+  "ids": {
+   "doi": "10.1109/asru57964.2023.10389632",
+   "arxiv": "2309.15223",
+   "s2": null,
+   "openalex": "W4391021820"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: speech recognition, out of scope",
+  "status": null
+ },
+ {
+  "title": "Bayesian Low-rank Adaptation for Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2308.13111",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: Bayesian LoRA, off-topic",
+  "status": null
+ },
+ {
+  "title": "INT2.1: Towards Fine-Tunable Quantized Large Language Models with Error Correction through Low-Rank Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2306.08162",
+   "arxiv": "2306.08162",
+   "s2": null,
+   "openalex": "W4380993074"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: quantisation, off-topic",
+  "status": null
+ },
+ {
+  "title": "The Expressive Power of Low-Rank Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2310.17513",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: LoRA theory, off-topic",
+  "status": null
+ },
+ {
+  "title": "Meta-Learning the Difference: Preparing Large Language Models for Efficient Adaptation",
+  "year": 2022,
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "ids": {
+   "doi": "10.1162/tacl_a_00517",
+   "arxiv": "2207.03509",
+   "s2": null,
+   "openalex": "W4313182274"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: meta-learning for LLM adaptation, off-topic",
+  "status": null
+ },
+ {
+  "title": "The Philosopher's Stone: Trojaning Plugins of Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2312.00374",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: LoRA security, off-topic",
+  "status": null
+ },
+ {
+  "title": "Bactrian-X: Multilingual Replicable Instruction-Following Models with Low-Rank Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2305.15011",
+   "arxiv": "2305.15011",
+   "s2": null,
+   "openalex": "W4378465252"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: instruction-following generative models, off-topic",
+  "status": null
+ },
+ {
+  "title": "Differentially Private Low-Rank Adaptation of Large Language Model Using Federated Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2312.17493",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: differential privacy, off-topic",
+  "status": null
+ },
+ {
+  "title": "Structured Pruning of Large Language Models",
+  "year": 2019,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.18653/v1/2020.emnlp-main.496",
+   "arxiv": "1910.04732",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: pruning, off-topic",
+  "status": null
+ },
+ {
+  "title": "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+  "year": 2023,
+  "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "ids": {
+   "doi": "10.18653/v1/2023.eacl-main.239",
+   "arxiv": "2210.07558",
+   "s2": null,
+   "openalex": "W4386566659"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "keep",
+  "reason": "keep: dynamic LoRA rank selection, related to the rank ablation",
+  "status": "verified",
+  "verified_by": [
+   "crossref_doi",
+   "crossref",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "FinGPT: Open-Source Financial Large Language Models",
+  "year": 2023,
+  "venue": "SSRN Electronic Journal",
+  "ids": {
+   "doi": "10.2139/ssrn.4489826",
+   "arxiv": "2306.06031",
+   "s2": null,
+   "openalex": "W4382998379"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Low-Rank RNN Adaptation for Context-Aware Language Modeling",
+  "year": 2018,
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "ids": {
+   "doi": "10.1162/tacl_a_00035",
+   "arxiv": "1710.02603",
+   "s2": null,
+   "openalex": "W2762009853"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: 2018 RNN adaptation, outside the seminal set",
+  "status": null
+ },
+ {
+  "title": "LoSparse: Structured Compression of Large Language Models based on Low-Rank and Sparse Approximation",
+  "year": 2023,
+  "venue": "International Conference on Machine Learning",
+  "ids": {
+   "doi": "10.48550/arxiv.2306.11222",
+   "arxiv": "2306.11222",
+   "s2": null,
+   "openalex": "W4381573231"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: compression, off-topic",
+  "status": null
+ },
+ {
+  "title": "Knowledge Sanitization of Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2309.11852",
+   "arxiv": "2309.11852",
+   "s2": null,
+   "openalex": "W4386977575"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: knowledge sanitisation, off-topic",
+  "status": null
+ },
+ {
+  "title": "Towards Efficient and Effective Adaptation of Large Language Models for Sequential Recommendation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.48550/arxiv.2310.01612",
+   "arxiv": "2310.01612",
+   "s2": null,
+   "openalex": "W4387355726"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S1"
+  ],
+  "decision": "drop",
+  "reason": "drop: recommendation, off-topic",
+  "status": null
+ },
+ {
+  "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+  "year": 2019,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "ids": {
+   "doi": "10.18653/v1/2020.acl-main.747",
+   "arxiv": "1911.02116",
+   "s2": null,
+   "openalex": "W2983040767"
+  },
+  "sources": [
+   "arxiv",
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "keep",
+  "reason": "keep (seminal): XLM-R, the encoder the toy project uses",
+  "status": "verified",
+  "conflict": "crossref and arxiv returned different papers; use only the hit whose title, first author and year match the candidate",
+  "verified_by": [
+   "crossref_doi",
+   "arxiv"
+  ]
+ },
+ {
+  "title": "Multi-SimLex: A Large-Scale Evaluation of Multilingual and Cross-Lingual Lexical Semantic Similarity",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2003.04866",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: lexical similarity resource, off-topic",
+  "status": null
+ },
+ {
+  "title": "Bridging the Gap between Language Models and Cross-Lingual Sequence Labeling",
+  "year": 2022,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2204.05210",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: sequence labelling, different task",
+  "status": null
+ },
+ {
+  "title": "Universal Sentence Representation Learning with Conditional Masked Language Model",
+  "year": 2020,
+  "venue": "arXiv",
+  "ids": {
+   "doi": null,
+   "arxiv": "2012.14388",
+   "s2": null,
+   "openalex": null
+  },
+  "sources": [
+   "arxiv"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: sentence representation, off-topic",
+  "status": null
+ },
+ {
+  "title": "Unsupervised Cross-Lingual Representation Learning for Speech Recognition",
+  "year": 2021,
+  "venue": "Interspeech (USB)",
+  "ids": {
+   "doi": "10.21437/interspeech.2021-329",
+   "arxiv": "2006.13979",
+   "s2": null,
+   "openalex": "W3037057938"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: speech, out of scope",
+  "status": null
+ },
+ {
+  "title": "XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale",
+  "year": 2022,
+  "venue": "Interspeech (USB)",
+  "ids": {
+   "doi": "10.21437/interspeech.2022-143",
+   "arxiv": "2111.09296",
+   "s2": null,
+   "openalex": "W3213029956"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: speech, out of scope",
+  "status": null
+ },
+ {
+  "title": "A Call for More Rigor in Unsupervised Cross-lingual Learning",
+  "year": 2020,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "ids": {
+   "doi": "10.18653/v1/2020.acl-main.658",
+   "arxiv": "2004.14958",
+   "s2": null,
+   "openalex": "W3021240322"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings",
+  "year": 2018,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "ids": {
+   "doi": "10.18653/v1/p18-1073",
+   "arxiv": "1805.06297",
+   "s2": null,
+   "openalex": "W2798908575"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: word-embedding mapping, off-topic",
+  "status": null
+ },
+ {
+  "title": "Evaluating Multilingual Text Encoders for Unsupervised Cross-Lingual Retrieval",
+  "year": 2021,
+  "venue": "Lecture notes in computer science",
+  "ids": {
+   "doi": "10.1007/978-3-030-72113-8_23",
+   "arxiv": "2101.08370",
+   "s2": null,
+   "openalex": "W3125563751"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: no abstract retrievable from OpenAlex/arXiv; not a targeted artifact paper",
+  "status": null
+ },
+ {
+  "title": "Unsupervised Cross-lingual Transfer of Word Embedding Spaces",
+  "year": 2018,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/d18-1268",
+   "arxiv": "1809.03633",
+   "s2": null,
+   "openalex": "W2889894161"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: word-embedding transfer, off-topic",
+  "status": null
+ },
+ {
+  "title": "Emoji-Powered Representation Learning for Cross-Lingual Sentiment Classification",
+  "year": 2019,
+  "venue": "International World Wide Web Conference (WWW)",
+  "ids": {
+   "doi": "10.1145/3308558.3313600",
+   "arxiv": "1806.02557",
+   "s2": null,
+   "openalex": "W2962947218"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "Translation Artifacts in Cross-lingual Transfer Learning",
+  "year": 2020,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2020.emnlp-main.618",
+   "arxiv": "2004.04721",
+   "s2": null,
+   "openalex": "W3016252650"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: translation artefacts, off-topic",
+  "status": null
+ },
+ {
+  "title": "Lightweight Cross-Lingual Sentence Representation Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ids": {
+   "doi": "10.18653/v1/2021.acl-long.226",
+   "arxiv": "2105.13856",
+   "s2": null,
+   "openalex": "W3175710106"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: sentence representation, off-topic",
+  "status": null
+ },
+ {
+  "title": "Choosing Transfer Languages for Cross-Lingual Learning",
+  "year": 2019,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "ids": {
+   "doi": "10.18653/v1/p19-1301",
+   "arxiv": "1905.12688",
+   "s2": null,
+   "openalex": "W2950733326"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: relevant but lower priority within the quick-survey budget (15-30 papers)",
+  "status": null
+ },
+ {
+  "title": "ERNIE-M: Enhanced Multilingual Representation by Aligning Cross-lingual Semantics with Monolingual Corpora",
+  "year": 2021,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "ids": {
+   "doi": "10.18653/v1/2021.emnlp-main.3",
+   "arxiv": "2012.15674",
+   "s2": null,
+   "openalex": "W3118106810"
+  },
+  "sources": [
+   "openalex"
+  ],
+  "queries": [
+   "S2"
+  ],
+  "decision": "drop",
+  "reason": "drop: multilingual pretraining variant, off-topic",
+  "status": null
+ }
+]

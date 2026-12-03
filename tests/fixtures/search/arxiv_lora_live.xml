@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JvQ/7JUVn/3Gg+byNzoszDiElZA</id>
+  <title>arXiv Query: search_query=all:low-rank AND all:adaptation AND all:LoRA&amp;id_list=&amp;start=0&amp;max_results=2</title>
+  <updated>2026-12-03T15:35:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:low-rank+AND+(all:adaptation+AND+all:LoRA)&amp;start=0&amp;max_results=2&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>2250</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.28222v1</id>
+    <title>Analyzing Quality-Latency-Resource Trade-offs in a Technical Documentation RAG Assistant Using LoRA Adaptation</title>
+    <updated>2026-05-27T09:37:55Z</updated>
+    <link href="https://arxiv.org/abs/2605.28222v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.28222v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study quality-latency-resource trade-offs in a documentation-grounded retrieval-augmented generation (RAG) system that uses Low-Rank Adaptation (LoRA) of the generator. We build a manually verified benchmark of 5,144 question-answer pairs over the official Kubernetes documentation and combine it with a fixed hybrid-retrieval pipeline (BGE-M3 dense, BGE-M3 native sparse, Reciprocal Rank Fusion, cross-encoder reranking). Over this benchmark we ablate 20 LoRA configurations on Llama-3.2-3B-Instruct and Llama-3.1-8B-Instruct across rank and target-module choices, and evaluate each on token-level F1, LLM-judged groundedness and correctness (pass@4), inference latency, inference memory, and training cost, all reported with bootstrap 95% confidence intervals. Pareto analysis shows that LoRA adapters acting only on the q and v attention projections consistently dominate the front, while the 3B/8B choice mainly defines operating regime. A param-matched control comparison further indicates that the q/v advantage is structural rather than purely parametric. The benchmark, selected adapters, and code are available at https://github.com/EugPal/rag-lora-tradeoffs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-27T09:37:55Z</published>
+    <arxiv:comment>13-page main body plus extended appendix; 6 figures; benchmark, LoRA adapters, and code at https://github.com/EugPal/rag-lora-tradeoffs</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Evgenii Palnikov</name>
+    </author>
+    <author>
+      <name>Elizaveta Gavrilova</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.09827v1</id>
+    <title>Low-Rank Adaptation with Task-Relevant Feature Enhancement for Fine-tuning Language Models</title>
+    <updated>2024-12-13T03:38:49Z</updated>
+    <link href="https://arxiv.org/abs/2412.09827v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.09827v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning pre-trained large language models in a parameter-efficient manner is widely studied for its effectiveness and efficiency. LoRA is one of the most widely used methods, which assumes that the optimization process is essentially low dimensional. Although LoRA has demonstrated commendable performance, there remains a significant performance gap between LoRA and full fine-tuning when learning new tasks. In this work, we propose Low-Rank Adaptation with Task-Relevant Feature Enhancement(LoRATRF) for enhancing task-relevant features from the perspective of editing neural network representations. To prioritize task-relevant features, a task-aware filter that selectively extracts valuable knowledge from hidden representations for the target or current task is designed. As the experiments on a vareity of datasets including NLU, commonsense reasoning and mathematical reasoning tasks demonstrates, our method reduces 33.71% parameters and achieves better performance on a variety of datasets in comparison with SOTA low-rank methods.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-13T03:38:49Z</published>
+    <arxiv:comment>6 Pages, 3 figures accepted by AAAI 2025 CoLoRAI - Connecting Low-Rank Representations in AI Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Changqun Li</name>
+    </author>
+    <author>
+      <name>Chaofan Ding</name>
+    </author>
+    <author>
+      <name>Kexin Luan</name>
+    </author>
+    <author>
+      <name>Xinhan Di</name>
+    </author>
+  </entry>
+</feed>

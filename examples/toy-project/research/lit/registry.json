@@ -1,0 +1,769 @@
+[
+  {
+    "title": "BnSentMix: A Diverse Bengali-English Code-Mixed Dataset for Sentiment Analysis",
+    "year": 2024,
+    "authors": [
+      "Sadia Alam",
+      "Md Farhan Ishmam",
+      "Navid Hasin Alvee",
+      "Md Shahnewaz Siddique",
+      "Md Azam Hossain",
+      "Abu Raihan Mostofa Kamal"
+    ],
+    "venue": "arXiv",
+    "arxiv_id": "2408.08964",
+    "abstract": "The widespread availability of code-mixed data can provide valuable insights into low-resource languages like Bengali, which have limited datasets. Sentiment analysis has been a fundamental text classification task across several languages for code-mixed data. However, there has yet to be a large-scale and diverse sentiment analysis dataset on code-mixed Bengali. We address this limitation by introducing BnSentMix, a sentiment analysis dataset on code-mixed Bengali consisting of 20,000 samples with 4 sentiment labels from Facebook, YouTube, and e-commerce sites. We ensure diversity in data sources to replicate realistic code-mixed scenarios. Additionally, we propose 14 baseline methods including novel transformer encoders further pre-trained on code-mixed Bengali-English, achieving an overall accuracy of 69.8% and an F1 score of 69.1% on sentiment classification tasks. Detailed analyses reveal variations in performance across different sentiment labels and text types, highlighting areas for future improvement.",
+    "found_in_section": "survey",
+    "reason": "keep: Bengali-English code-mixed sentiment dataset (romanised input, our setting)",
+    "label": "preprint",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Alam2024BnsentmixDiverse"
+  },
+  {
+    "title": "Sentiment analysis in Bengali via transfer learning using multi-lingual BERT",
+    "year": 2020,
+    "authors": [
+      "Khondoker Ittehadul Islam",
+      "Md Saiful Islam",
+      "Md Ruhul Amin"
+    ],
+    "venue": "2020 23rd International Conference on Computer and Information Technology (ICCIT)",
+    "doi": "10.1109/iccit51783.2020.9392653",
+    "arxiv_id": "2012.07538",
+    "abstract": "Sentiment analysis (SA) in Bengali is challenging due to this Indo-Aryan language's highly inflected properties with more than 160 different inflected forms for verbs and 36 different forms for noun and 24 different forms for pronouns. The lack of standard labeled datasets in the Bengali domain makes the task of SA even harder. In this paper, we present manually tagged 2-class and 3-class SA datasets in Bengali. We also demonstrate that the multi-lingual BERT model with relevant extensions can be trained via the approach of transfer learning over those novel datasets to improve the state-of-the-art performance in sentiment classification tasks. This deep learning model achieves an accuracy of 71\\% for 2-class sentiment classification compared to the current state-of-the-art accuracy of 68\\%. We also present the very first Bengali SA classifier for the 3-class manually tagged dataset, and our proposed model achieves an accuracy of 60\\%. We further use this model to analyze the sentiment of public comments in the online daily newspaper. Our analysis shows that people post negative comments for political or sports news more often, while the religious article comments represent positive sentiment. The dataset and code is publicly available at https://github.com/KhondokerIslam/Bengali\\_Sentiment.",
+    "found_in_section": "survey",
+    "reason": "keep: Bengali sentiment via multilingual BERT transfer, direct baseline family",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Islam2020SentimentAnalysis"
+  },
+  {
+    "title": "BAN-ABSA: An Aspect-Based Sentiment Analysis dataset for Bengali and it's baseline evaluation",
+    "year": 2021,
+    "authors": [
+      "Mahfuz Ahmed Masum",
+      "Sheikh Junayed Ahmed",
+      "Ayesha Tasnim",
+      "Md. Saiful Islam"
+    ],
+    "venue": "Algorithms for Intelligent Systems",
+    "doi": "10.1007/978-981-16-0586-4_31",
+    "arxiv_id": "2012.00288",
+    "abstract": "Due to the breathtaking growth of social media or newspaper user comments, online product reviews comments, sentiment analysis (SA) has captured substantial interest from the researchers. With the fast increase of domain, SA work aims not only to predict the sentiment of a sentence or document but also to give the necessary detail on different aspects of the sentence or document (i.e. aspect-based sentiment analysis). A considerable number of datasets for SA and aspect-based sentiment analysis (ABSA) have been made available for English and other well-known European languages. In this paper, we present a manually annotated Bengali dataset of high quality, BAN-ABSA, which is annotated with aspect and its associated sentiment by 3 native Bengali speakers. The dataset consists of 2,619 positive, 4,721 negative and 1,669 neutral data samples from 9,009 unique comments gathered from some famous Bengali news portals. In addition, we conducted a baseline evaluation with a focus on deep learning model, achieved an accuracy of 78.75% for aspect term extraction and accuracy of 71.08% for sentiment classification. Experiments on the BAN-ABSA dataset show that the CNN model is better in terms of accuracy though Bi-LSTM significantly outperforms CNN model in terms of average F1-score.",
+    "found_in_section": "survey",
+    "reason": "keep: Bengali aspect-based sentiment dataset and baselines",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Masum2021BanAbsa"
+  },
+  {
+    "title": "The \"Colonial Impulse\" of Natural Language Processing: An Audit of Bengali Sentiment Analysis Tools and Their Identity-based Biases",
+    "year": 2024,
+    "authors": [
+      "Dipto Das",
+      "Shion Guha",
+      "Jed R. Brubaker",
+      "Bryan Semaan"
+    ],
+    "venue": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+    "doi": "10.1145/3613904.3642669",
+    "arxiv_id": "2401.10535",
+    "abstract": "While colonization has sociohistorically impacted people's identities across various dimensions, those colonial values and biases continue to be perpetuated by sociotechnical systems. One category of sociotechnical systems--sentiment analysis tools--can also perpetuate colonial values and bias, yet less attention has been paid to how such tools may be complicit in perpetuating coloniality, although they are often used to guide various practices (e.g., content moderation). In this paper, we explore potential bias in sentiment analysis tools in the context of Bengali communities that have experienced and continue to experience the impacts of colonialism. Drawing on identity categories most impacted by colonialism amongst local Bengali communities, we focused our analytic attention on gender, religion, and nationality. We conducted an algorithmic audit of all sentiment analysis tools for Bengali, available on the Python package index (PyPI) and GitHub. Despite similar semantic content and structure, our analyses showed that in addition to inconsistencies in output from different tools, Bengali sentiment analysis tools exhibit bias between different identity categories and respond differently to different ways of identity expression. Connecting our findings with colonially shaped sociocultural structures of Bengali communities, we discuss the implications of downstream bias of sentiment analysis tools.",
+    "found_in_section": "survey",
+    "reason": "keep: audit of Bengali sentiment tools and their biases, motivates careful evaluation",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Das2024ColonialImpulse"
+  },
+  {
+    "title": "Milestones in Bengali Sentiment Analysis leveraging Transformer-models: Fundamentals, Challenges and Future Directions",
+    "year": 2024,
+    "authors": [
+      "Saptarshi Sengupta",
+      "Shreya Ghosh",
+      "Prasenjit Mitra",
+      "Tarikul Islam Tamiti"
+    ],
+    "venue": "arXiv",
+    "arxiv_id": "2401.07847",
+    "abstract": "Sentiment Analysis (SA) refers to the task of associating a view polarity (usually, positive, negative, or neutral; or even fine-grained such as slightly angry, sad, etc.) to a given text, essentially breaking it down to a supervised (since we have the view labels apriori) classification task. Although heavily studied in resource-rich languages such as English thus pushing the SOTA by leaps and bounds, owing to the arrival of the Transformer architecture, the same cannot be said for resource-poor languages such as Bengali (BN). For a language spoken by roughly 300 million people, the technology enabling them to run trials on their favored tongue is severely lacking. In this paper, we analyze the SOTA for SA in Bengali, particularly, Transformer-based models. We discuss available datasets, their drawbacks, the nuances associated with Bengali i.e. what makes this a challenging language to apply SA on, and finally provide insights for future direction to mitigate the limitations in the field.",
+    "found_in_section": "survey",
+    "reason": "keep: overview of transformer models for Bengali sentiment analysis",
+    "label": "preprint",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Sengupta2024MilestonesBengali"
+  },
+  {
+    "title": "Classification Benchmarks for Under-resourced Bengali Language based on Multichannel Convolutional-LSTM Network",
+    "year": 2020,
+    "authors": [
+      "Md. Rezaul Karim",
+      "Bharathi Raja Chakravarthi",
+      "John P. McCrae",
+      "Michael Cochez"
+    ],
+    "venue": "2020 IEEE 7th International Conference on Data Science and Advanced Analytics (DSAA)",
+    "doi": "10.1109/dsaa49011.2020.00053",
+    "arxiv_id": "2004.07807",
+    "abstract": "Exponential growths of social media and micro-blogging sites not only provide platforms for empowering freedom of expressions and individual voices but also enables people to express anti-social behaviour like online harassment, cyberbullying, and hate speech. Numerous works have been proposed to utilize these data for social and anti-social behaviours analysis, document characterization, and sentiment analysis by predicting the contexts mostly for highly resourced languages such as English. However, there are languages that are under-resources, e.g., South Asian languages like Bengali, Tamil, Assamese, Telugu that lack of computational resources for the NLP tasks. In this paper, we provide several classification benchmarks for Bengali, an under-resourced language. We prepared three datasets of expressing hate, commonly used topics, and opinions for hate speech detection, document classification, and sentiment analysis, respectively. We built the largest Bengali word embedding models to date based on 250 million articles, which we call BengFastText. We perform three different experiments, covering document classification, sentiment analysis, and hate speech detection. We incorporate word embeddings into a Multichannel Convolutional-LSTM (MConv-LSTM) network for predicting different types of hate speech, document classification, and sentiment analysis. Experiments demonstrate that BengFastText can capture the semantics of words from respective contexts correctly. Evaluations against several baseline embedding models, e.g., Word2Vec and GloVe yield up to 92.30%, 82.25%, and 90.45% F1-scores in case of document classification, sentiment analysis, and hate speech detection, respectively during 5-fold cross-validation tests.",
+    "found_in_section": "survey",
+    "reason": "keep: Bengali text classification benchmarks for an under-resourced language",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Karim2020ClassificationBenchmarks"
+  },
+  {
+    "title": "BenLLMEval: A Comprehensive Evaluation into the Potentials and Pitfalls of Large Language Models on Bengali NLP",
+    "year": 2024,
+    "authors": [
+      "Mohsinul Kabir",
+      "Mohammed Saidul Islam",
+      "Md Tahmid Rahman Laskar",
+      "Mir Tafseer Nayeem",
+      "M Saiful Bari",
+      "Enamul Hoque"
+    ],
+    "venue": "Proceedings of the Language Resources and Evaluation Conference",
+    "doi": "10.63317/5i2sb9uio9fs",
+    "arxiv_id": "2309.13173",
+    "abstract": "Large Language Models (LLMs) have emerged as one of the most important breakthroughs in NLP for their impressive skills in language generation and other language-specific tasks. Though LLMs have been evaluated in various tasks, mostly in English, they have not yet undergone thorough evaluation in under-resourced languages such as Bengali (Bangla). To this end, this paper introduces BenLLM-Eval, which consists of a comprehensive evaluation of LLMs to benchmark their performance in the Bengali language that has modest resources. In this regard, we select various important and diverse Bengali NLP tasks, such as text summarization, question answering, paraphrasing, natural language inference, transliteration, text classification, and sentiment analysis for zero-shot evaluation of popular LLMs, namely, GPT-3.5, LLaMA-2-13b-chat, and Claude-2. Our experimental results demonstrate that while in some Bengali NLP tasks, zero-shot LLMs could achieve performance on par, or even better than current SOTA fine-tuned models; in most tasks, their performance is quite poor (with the performance of open-source LLMs like LLaMA-2-13b-chat being significantly bad) in comparison to the current SOTA results. Therefore, it calls for further efforts to develop a better understanding of LLMs in modest-resourced languages like Bengali.",
+    "found_in_section": "survey",
+    "reason": "keep: evaluation of LLMs on Bengali NLP tasks including sentiment",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Kabir2024BenllmevalComprehensive"
+  },
+  {
+    "title": "Critical Analysis of BERT and LSTM Model for Bengali Sentiment Analysis Across Varied Datasets",
+    "year": 2023,
+    "authors": [
+      "Md Mehrab Hossain",
+      "Iffat Ara Helal Akhi",
+      "Syeda Rafiatus Sama Raisa",
+      "Taskin Sultana Onni",
+      "Ariful Islam Rifat",
+      "Ashraful Islam"
+    ],
+    "venue": "2023 IEEE 15th International Conference on Computational Intelligence and Communication Networks (CICN)",
+    "doi": "10.1109/cicn59264.2023.10402353",
+    "abstract": "Bengali sentiment analysis is a fast-developing field with a wide range of uses, including social media monitoring, market research, and user feedback analysis. In order to develop reliable models that can accurately represent the complex emotional expressions found in Bengali text, this study explores Bengali sentiment analysis. This research stands out for its thorough examination of multiple sentiment analysis models, including both conventional BiLSTM models and cutting-edge BERT-based models. Our analysis provides insightful information about the performance of the model on three different sentiment datasets: SentiNob, Social Media Comments, and Bengali Sentiment. The best-performing models highlight differences between datasets and highlight the impact of dataset-specific features. Kowsher/model-bangla-bert is a highly adaptive performer in the SENTINOB dataset, demonstrating adaptability with a strong F1 score of 73% and Accuracy of 72%. In close pursuit, Csebuetnlp/banglabert exhibits dependability and equilibrium, achieving the highest F1 score and accuracy of 75% and 74%, respectively. With an amazing F1 score of 90%, Kowsher/model-bangla-bert emerges as the top performer in the SOCIAL MEDIA COMMENTS dataset, demonstrating remarkable precision and recall. Kowsher/model-bangla-bert is a standout performer in the BENGALI SENTIMENT dataset, exhibiting adaptability while sustaining a high F1 score of 67% and the highest Precision of 70%. We find that FastText + BiLSTM consistently achieves a competitive F1 score of 65%. By providing a thorough comparative analysis of these models across several datasets, this study not only closes a significant gap in the literature but also provides a roadmap for future research in Bengali sentiment analysis. We suggest future directions for domain adaptation, multi-class learning, and improvement. This research lays the groundwork for the creation of more responsible and effective AI models in the field of sentiment analysis in Bengali by carefully examining various models, datasets, and performance metrics.",
+    "found_in_section": "survey",
+    "reason": "keep: BERT vs LSTM for Bengali sentiment across datasets",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Hossain2023CriticalAnalysis"
+  },
+  {
+    "title": "Addressing Class Imbalance in Bengali Sentiment Analysis: A Comparative Study of BanglaBERT and Multilingual BERT",
+    "year": 2025,
+    "authors": [
+      "Mahmud Kabir Yousuf",
+      "Mahmudul Hasan Rifat",
+      "Pronoy Kumar Mondal",
+      "Anmay Paul Arpan",
+      "Md.Mahmudul Islam",
+      "Md Sadekur Rahman"
+    ],
+    "venue": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)",
+    "doi": "10.1109/ecce64574.2025.11013469",
+    "abstract": "Sentiment analysis is one of the major tasks in NLP that involves understanding user emotions and opinions from textual data. While sentiment analysis has seen extensive research in English and other widely spoken languages, the exploration of the same in the Bengali language is limited. In this paper, a novel approach for the sentiment analysis of Bengali texts is proposed, using two pre-trained transformer models, namely BanglaBERT and mBERT (bert-base-multilingual-cased). BanglaBERT and mBERT both fine tunes on our custom dataset to achieve superior performance in the sentiment classification task. The effectiveness of the proposed method is demonstrated on a manually labelled dataset of Facebook comments, where class imbalance is handled using a two-step resampling strategy. These results show that the BanglaBERT and mBERT achieved accuracies as high as 86% and 87% on our dataset after balancing using random oversampler and undersampler technique to outperform the current results in Bengali sentiment analysis and state-of-the-art performances. This therefore forms a clear indication that a model such as BERT will have its effectiveness considerably enriched by a language-specific counterpart, especially for settings where classes are highly sensitive to imbalance and generalization is across diverse sentiment categories.",
+    "found_in_section": "survey",
+    "reason": "keep: class imbalance in Bengali sentiment with BanglaBERT (our data is imbalanced)",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Yousuf2025AddressingClass"
+  },
+  {
+    "title": "A Review of Bangla Natural Language Processing Tasks and the Utility of Transformer Models",
+    "year": 2021,
+    "authors": [
+      "Firoj Alam",
+      "Arid Hasan",
+      "Tanvirul Alam",
+      "Akib Khan",
+      "Janntatul Tajrin",
+      "Naira Khan",
+      "Shammur Absar Chowdhury"
+    ],
+    "venue": "arXiv",
+    "arxiv_id": "2107.03844",
+    "abstract": "Bangla -- ranked as the 6th most widely spoken language across the world (https://www.ethnologue.com/guides/ethnologue200), with 230 million native speakers -- is still considered as a low-resource language in the natural language processing (NLP) community. With three decades of research, Bangla NLP (BNLP) is still lagging behind mainly due to the scarcity of resources and the challenges that come with it. There is sparse work in different areas of BNLP; however, a thorough survey reporting previous work and recent advances is yet to be done. In this study, we first provide a review of Bangla NLP tasks, resources, and tools available to the research community; we benchmark datasets collected from various platforms for nine NLP tasks using current state-of-the-art algorithms (i.e., transformer-based models). We provide comparative results for the studied NLP tasks by comparing monolingual vs. multilingual models of varying sizes. We report our results using both individual and consolidated datasets and provide data splits for future research. We reviewed a total of 108 papers and conducted 175 sets of experiments. Our results show promising performance using transformer-based models while highlighting the trade-off with computational costs. We hope that such a comprehensive survey will motivate the community to build on and further advance the research on Bangla NLP.",
+    "found_in_section": "survey",
+    "reason": "keep: review of Bangla NLP tasks and transformer models",
+    "label": "preprint",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Alam2021ReviewBangla"
+  },
+  {
+    "title": "Bangla Text Classification using Transformers",
+    "year": 2020,
+    "authors": [
+      "Tanvirul Alam",
+      "Akib Khan",
+      "Firoj Alam"
+    ],
+    "venue": "arXiv",
+    "arxiv_id": "2011.04446",
+    "abstract": "Text classification has been one of the earliest problems in NLP. Over time the scope of application areas has broadened and the difficulty of dealing with new areas (e.g., noisy social media content) has increased. The problem-solving strategy switched from classical machine learning to deep learning algorithms. One of the recent deep neural network architecture is the Transformer. Models designed with this type of network and its variants recently showed their success in many downstream natural language processing tasks, especially for resource-rich languages, e.g., English. However, these models have not been explored fully for Bangla text classification tasks. In this work, we fine-tune multilingual transformer models for Bangla text classification tasks in different domains, including sentiment analysis, emotion detection, news categorization, and authorship attribution. We obtain the state of the art results on six benchmark datasets, improving upon the previous results by 5-29% accuracy across different tasks.",
+    "found_in_section": "survey",
+    "reason": "keep: transformers for Bangla text classification",
+    "label": "preprint",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Alam2020BanglaText"
+  },
+  {
+    "title": "RSM-NLP at BLP-2023 Task 2: Bangla Sentiment Analysis using Weighted and Majority Voted Fine-Tuned Transformers",
+    "year": 2023,
+    "authors": [
+      "Pratinav Seth",
+      "Rashi Goel",
+      "Komal Mathur",
+      "Swetha Vemulapalli"
+    ],
+    "venue": "Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)",
+    "doi": "10.18653/v1/2023.banglalp-1.40",
+    "arxiv_id": "2310.14261",
+    "abstract": "This paper describes our approach to submissions made at Shared Task 2 at BLP Workshop - Sentiment Analysis of Bangla Social Media Posts. Sentiment Analysis is an action research area in the digital age. With the rapid and constant growth of online social media sites and services and the increasing amount of textual data, the application of automatic Sentiment Analysis is on the rise. However, most of the research in this domain is based on the English language. Despite being the world's sixth most widely spoken language, little work has been done in Bangla. This task aims to promote work on Bangla Sentiment Analysis while identifying the polarity of social media content by determining whether the sentiment expressed in the text is Positive, Negative, or Neutral. Our approach consists of experimenting and finetuning various multilingual and pre-trained BERT-based models on our downstream tasks and using a Majority Voting and Weighted ensemble model that outperforms individual baseline model scores. Our system scored 0.711 for the multiclass classification task and scored 10th place among the participants on the leaderboard for the shared task. Our code is available at https://github.com/ptnv-s/RSM-NLP-BLP-Task2 .",
+    "found_in_section": "survey",
+    "reason": "keep: shared-task system for Bangla sentiment (BLP-2023)",
+    "label": "workshop",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Seth2023RsmNlp"
+  },
+  {
+    "title": "BanTH: A Multi-label Hate Speech Detection Dataset for Transliterated Bangla",
+    "year": 2025,
+    "authors": [
+      "Fabiha Haider",
+      "Fariha Tanjim Shifat",
+      "Md Farhan Ishmam",
+      "Md Sakib Ul Rahman Sourove",
+      "Deeparghya Dutta Barua",
+      "Md Fahim",
+      "Md Farhad Alam Bhuiyan"
+    ],
+    "venue": "Findings of the Association for Computational Linguistics: NAACL 2025",
+    "doi": "10.18653/v1/2025.findings-naacl.403",
+    "arxiv_id": "2410.13281",
+    "abstract": "The proliferation of transliterated texts in digital spaces has emphasized the need for detecting and classifying hate speech in languages beyond English, particularly in low-resource languages. As online discourse can perpetuate discrimination based on target groups, e.g. gender, religion, and origin, multi-label classification of hateful content can help in comprehending hate motivation and enhance content moderation. While previous efforts have focused on monolingual or binary hate classification tasks, no work has yet addressed the challenge of multi-label hate speech classification in transliterated Bangla. We introduce BanTH, the first multi-label transliterated Bangla hate speech dataset comprising 37.3k samples. The samples are sourced from YouTube comments, where each instance is labeled with one or more target groups, reflecting the regional demographic. We establish novel transformer encoder-based baselines by further pre-training on transliterated Bangla corpus. We also propose a novel translation-based LLM prompting strategy for transliterated text. Experiments reveal that our further pre-trained encoders are achieving state-of-the-art performance on the BanTH dataset, while our translation-based prompting outperforms other strategies in the zero-shot setting. The introduction of BanTH not only fills a critical gap in hate speech research for Bangla but also sets the stage for future exploration into code-mixed and multi-label classification challenges in underrepresented languages.",
+    "found_in_section": "survey",
+    "reason": "keep: classification of transliterated (romanised) Bangla",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Haider2025BanthMulti"
+  },
+  {
+    "title": "Analyzing Sentiments in eLearning: A Comparative Study of Bangla and Romanized Bangla Text Using Transformers",
+    "year": 2024,
+    "authors": [
+      "Md Akash Rahman",
+      "Manoara Begum",
+      "Tanjim Mahmud",
+      "Mohammad Shahadat Hossain",
+      "Karl Andersson"
+    ],
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2024.3419024",
+    "abstract": "In the modern world, learning is becoming increasingly critical due to rapid technological breakthroughs, which highlight the need for continuous skill development in both the personal and professional spheres. As a result, eLearning is a cutting-edge approach to education that delivers lessons, courses, and instructional materials remotely via digital technology and the Internet. It makes learning more flexible and accessible by enabling users to interact with teachers online and access classes or other content. Sentiment analysis is an eLearning technique that evaluates user opinions, typically via written feedback, to improve the overall quality of instruction in a course. Sentiment analysis for e-learning feedback has been extensively studied in several languages, except Bangla and Romanized Bangla. The three datasets produced were one for Bangla, one for Romanized Bangla, and one for a combination of Bangla and Romanized. Three datasets contained 3178 Bangla, 3090 Romanized Bangla, and 6268 Bangla and Romanized Bangla texts. The feedback has been divided into three categories: positive, negative, and neutral. The validation of the datasets was conducted using Krippendorff’s alpha and Cohen’s kappa metrics, ensuring the reliability and consistency of the dataset annotations. Several techniques were used to train the preprocessed datasets, including transformers, deep learning, machine learning, ensemble learning, and hybrid approaches. Transformer-based algorithms, such as XLM-RoBERTa, outperformed the others in terms of accuracy, achieving the highest values of 89.46% and 85.81% for the Bangla and Combined datasets. At 89.59%, ANN demonstrated exceptional performance on the Romanized Bangla dataset.",
+    "found_in_section": "survey",
+    "reason": "keep: sentiment on Bangla vs romanised Bangla text",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Rahman2024AnalyzingSentiments"
+  },
+  {
+    "title": "Bangla-BERT: Transformer-Based Efficient Model for Transfer Learning and Language Understanding",
+    "year": 2022,
+    "authors": [
+      "M. Kowsher",
+      "Abdullah As Sami",
+      "Nusrat Jahan Prottasha",
+      "Mohammad Shamsul Arefin",
+      "Pranab Kumar Dhar",
+      "Takeshi Koshiba"
+    ],
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2022.3197662",
+    "abstract": "The advent of pre-trained language models has directed a new era of Natural Language Processing (NLP), enabling us to create powerful language models. Among these models, Transformer-based models like BERT have grown in popularity due to their cutting-edge effectiveness. However, these models heavily rely on resource-intensive languages, forcing other languages into multilingual models(mBERT). The two fundamental challenges with mBERT become significantly more challenging in a resource-constrained language like Bangla. It was trained on a limited and organized dataset and contained weights for all other languages. Besides, current research on other languages suggests that a language-specific BERT model will exceed multilingual ones. This paper introduces Bangla-BERTa, a monolingual BERT model for the Bangla language. Despite the limited data available for NLP tasks in Bangla, we perform pre-training on the largest Bangla language model dataset, BanglaLM, which we constructed using 40 GB of text data. Bangla-BERT achieves the highest results in all datasets and vastly improves the state-of-the-art performance in binary linguistic classification, multilabel extraction, and named entity recognition, outperforming multilingual BERT and other previous research. The pre-trained model is assessed against several non-contextual models such as Bangla fasttext and word2vec the downstream tasks. Finally, this model is evaluated by transfer learning based on hybrid deep learning models such as LSTM, CNN, and CRF in NER, and it is observed that Bangla-BERT outperforms state-of-the-art methods. The proposed Bangla-BERT model is assessed by using benchmark datasets, including Banfakenews, Sentiment Analysis on Bengali News Comments, and Cross-lingual Sentiment Analysis in Bengali. Finally, it is concluded that Bangla-BERT surpasses all prior state-of-the-art results by 3.52%, 2.2%, and 5.3%.",
+    "found_in_section": "survey",
+    "reason": "keep: Bangla-specific BERT model",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Kowsher2022BanglaBert"
+  },
+  {
+    "title": "Parameter-Efficient Language Model Tuning with Active Learning in Low-Resource Settings",
+    "year": 2023,
+    "authors": [
+      "Josip Jukić",
+      "Jan Snajder"
+    ],
+    "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+    "doi": "10.18653/v1/2023.emnlp-main.307",
+    "arxiv_id": "2305.14576",
+    "abstract": "Pre-trained language models (PLMs) have ignited a surge in demand for effective fine-tuning techniques, particularly in low-resource domains and languages. Active learning (AL), a set of algorithms designed to decrease labeling costs by minimizing label complexity, has shown promise in confronting the labeling bottleneck. In parallel, adapter modules designed for parameter-efficient fine-tuning (PEFT) have demonstrated notable potential in low-resource settings. However, the interplay between AL and adapter-based PEFT remains unexplored. We present an empirical study of PEFT behavior with AL in low-resource settings for text classification tasks. Our findings affirm the superiority of PEFT over full-fine tuning (FFT) in low-resource settings and demonstrate that this advantage persists in AL setups. We further examine the properties of PEFT and FFT through the lens of forgetting dynamics and instance-level representations, where we find that PEFT yields more stable representations of early and middle layers compared to FFT. Our research underscores the synergistic potential of AL and PEFT in low-resource settings, paving the way for advancements in efficient and effective fine-tuning.",
+    "found_in_section": "survey",
+    "reason": "keep: parameter-efficient tuning in low-resource settings",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Jukic2023ParameterEfficient"
+  },
+  {
+    "title": "Leveraging Parameter Efficient Training Methods for Low Resource Text Classification: A Case Study in Marathi",
+    "year": 2024,
+    "authors": [
+      "Pranita Deshmukh",
+      "Nikita Kulkarni",
+      "Sanhita Kulkarni",
+      "Kareena Manghani",
+      "Raviraj Joshi"
+    ],
+    "venue": "2024 IEEE 9th International Conference for Convergence in Technology (I2CT)",
+    "doi": "10.1109/i2ct61223.2024.10543946",
+    "arxiv_id": "2408.03172",
+    "abstract": "With the surge in digital content in low-resource languages, there is an escalating demand for advanced Natural Language Processing (NLP) techniques tailored to these languages. BERT (Bidirectional Encoder Representations from Transformers), serving as the foundational framework for numerous NLP architectures and language models, is increasingly employed for the development of low-resource NLP models. Parameter Efficient Fine-Tuning (PEFT) is a method for fine-tuning Large Language Models (LLMs) and reducing the training parameters to some extent to decrease the computational costs needed for training the model and achieve results comparable to a fully fine-tuned model. In this work, we present a study of PEFT methods for the Indic low-resource language Marathi. We conduct a comprehensive analysis of PEFT methods applied to various monolingual and multilingual Marathi BERT models. These approaches are evaluated on prominent text classification datasets like MahaSent, MahaHate, and MahaNews. The incorporation of PEFT techniques is demonstrated to significantly expedite the training speed of the models, addressing a critical aspect of model development and deployment. In this study, we explore Low-Rank Adaptation of Large Language Models (LoRA) and adapter methods for low-resource text classification. We show that these methods are competitive with full fine-tuning and can be used without loss in accuracy. This study contributes valuable insights into the effectiveness of Marathi BERT models, offering a foundation for the continued advancement of NLP capabilities in Marathi and similar Indic languages.",
+    "found_in_section": "survey",
+    "reason": "keep: parameter-efficient training for low-resource text classification",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Deshmukh2024LeveragingParameter"
+  },
+  {
+    "title": "Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning",
+    "year": 2022,
+    "authors": [
+      "Jesujoba O. Alabi",
+      "David Ifeoluwa Adelani",
+      "Marius Mosbach",
+      "Dietrich Klakow"
+    ],
+    "venue": "arXiv",
+    "arxiv_id": "2204.06487",
+    "abstract": "Multilingual pre-trained language models (PLMs) have demonstrated impressive performance on several downstream tasks for both high-resourced and low-resourced languages. However, there is still a large performance drop for languages unseen during pre-training, especially African languages. One of the most effective approaches to adapt to a new language is \\textit{language adaptive fine-tuning} (LAFT) -- fine-tuning a multilingual PLM on monolingual texts of a language using the pre-training objective. However, adapting to a target language individually takes a large disk space and limits the cross-lingual transfer abilities of the resulting models because they have been specialized for a single language. In this paper, we perform \\textit{multilingual adaptive fine-tuning} on 17 most-resourced African languages and three other high-resource languages widely spoken on the African continent to encourage cross-lingual transfer learning. To further specialize the multilingual PLM, we removed vocabulary tokens from the embedding layer that corresponds to non-African writing scripts before MAFT, thus reducing the model size by around 50%. Our evaluation on two multilingual PLMs (AfriBERTa and XLM-R) and three NLP tasks (NER, news topic classification, and sentiment classification) shows that our approach is competitive to applying LAFT on individual languages while requiring significantly less disk space. Additionally, we show that our adapted PLM also improves the zero-shot cross-lingual transfer abilities of parameter efficient fine-tuning methods.",
+    "found_in_section": "survey",
+    "reason": "keep: adapting pretrained LMs to low-resource languages (African languages)",
+    "label": "preprint",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Alabi2022AdaptingPre"
+  },
+  {
+    "title": "Masakhane-Afrisenti at SemEval-2023 Task 12: Sentiment Analysis using Afro-centric Language Models and Adapters for Low-resource African Languages",
+    "year": 2023,
+    "authors": [
+      "Israel Abebe Azime",
+      "Sana Al-azzawi",
+      "Atnafu Lambebo Tonja",
+      "Iyanuoluwa Shode",
+      "Jesujoba Alabi",
+      "Ayodele Awokoya",
+      "Mardiyyah Oduwole",
+      "Tosin Adewumi",
+      "Samuel Fanijo",
+      "Awosan Oyinkansola"
+    ],
+    "venue": "Proceedings of the The 17th International Workshop on Semantic Evaluation (SemEval-2023)",
+    "doi": "10.18653/v1/2023.semeval-1.182",
+    "arxiv_id": "2304.06459",
+    "abstract": "AfriSenti-SemEval Shared Task 12 of SemEval-2023. The task aims to perform monolingual sentiment classification (sub-task A) for 12 African languages, multilingual sentiment classification (sub-task B), and zero-shot sentiment classification (task C). For sub-task A, we conducted experiments using classical machine learning classifiers, Afro-centric language models, and language-specific models. For task B, we fine-tuned multilingual pre-trained language models that support many of the languages in the task. For task C, we used we make use of a parameter-efficient Adapter approach that leverages monolingual texts in the target language for effective zero-shot transfer. Our findings suggest that using pre-trained Afro-centric language models improves performance for low-resource African languages. We also ran experiments using adapters for zero-shot tasks, and the results suggest that we can obtain promising results by using adapters with a limited amount of resources.",
+    "found_in_section": "survey",
+    "reason": "keep: low-resource sentiment with language-specific models (SemEval-2023 Task 12)",
+    "label": "workshop",
+    "seminal": false,
+    "verified_by": [
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv"
+    ],
+    "citation_key": "Azime2023MasakhaneAfrisenti"
+  },
+  {
+    "title": "Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT",
+    "year": 2025,
+    "authors": [
+      "Steve Nwaiwu"
+    ],
+    "venue": "Frontiers in Big Data",
+    "doi": "10.3389/fdata.2025.1677331",
+    "abstract": "The successful application of large-scale transformer models in Natural Language Processing (NLP) is often hindered by the substantial computational cost and data requirements of full fine-tuning. This challenge is particularly acute in low-resource settings, where standard fine-tuning can lead to catastrophic overfitting and model collapse. To address this, Parameter-Efficient Fine-Tuning (PEFT) methods have emerged as a promising solution. However, a direct comparative analysis of their trade-offs under unified low-resource conditions is lacking. This study provides a rigorous empirical evaluation of three prominent PEFT methods: Low-Rank Adaptation (LoRA), Infused Adapter by Inhibiting and Amplifying Inner Activations (IA3), and a Representation Fine-Tuning (ReFT) strategy. Using a DistilBERT base model on low-resource versions of the AG News and Amazon Reviews datasets, the present work compares these methods against a full fine-tuning baseline across accuracy, F1 score, trainable parameters, and GPU memory usage. The findings reveal that while all PEFT methods dramatically outperform the baseline, LoRA consistently achieves the highest F1 scores (0.909 on Amazon Reviews). Critically, ReFT delivers nearly identical performance (~98% of LoRA's F1 score) while training only ~3% of the parameters, establishing it as the most efficient method. This research demonstrates that PEFT is not merely an efficiency optimization, but a necessary tool for robust generalization in data-scarce environments, providing practitioners with a clear guide to navigate the performance-efficiency trade-off. By unifying these evaluations under controlled conditions, this study advances beyond fragmented prior research and offers a systematic framework for selecting PEFT strategies.",
+    "found_in_section": "survey",
+    "reason": "keep: comparative study of LoRA-style PEFT for low-resource text classification",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Nwaiwu2025ParameterEfficient"
+  },
+  {
+    "title": "Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey",
+    "year": 2024,
+    "authors": [
+      "Zeyu Han",
+      "Chao Gao",
+      "Jinyang Liu",
+      "Jeff Zhang",
+      "Sai Qian Zhang"
+    ],
+    "venue": "Transactions on machine learning research",
+    "arxiv_id": "2403.14608",
+    "abstract": "Large models represent a groundbreaking advancement in multiple application fields, enabling remarkable achievements across various tasks. However, their unprecedented scale comes with significant computational costs. These models, often consisting of billions of parameters, require vast amounts of computational resources for execution. Especially, the expansive scale and computational demands pose considerable challenges when customizing them for particular downstream tasks, particularly over the hardware platforms constrained by computational capabilities. Parameter Efficient Fine-Tuning (PEFT) provides a practical solution by efficiently adjusting the large models over the various downstream tasks. In particular, PEFT refers to the process of adjusting the parameters of a pre-trained large model to adapt it to a specific task or domain while minimizing the number of additional parameters introduced or computational resources required. This approach is particularly important when dealing with large-scale language models with high parameter counts, as fine-tuning these models from scratch can be computationally expensive and resource-intensive, posing considerable challenges in the supporting system platform design. In this survey, we present comprehensive studies of various PEFT algorithms, examining their performance and computational overhead. Moreover, we provide an overview of applications developed using different PEFT algorithms and discuss common techniques employed to mitigate computation costs for PEFT. In addition to providing an extensive survey from an algorithmic standpoint, we also examine various real-world system designs to investigate the implementation costs associated with different PEFT approaches. This survey serves as a valuable resource for researchers aiming to understand both the PEFT algorithm and its system implementation, offering detailed ......",
+    "found_in_section": "survey",
+    "reason": "keep: survey of parameter-efficient fine-tuning",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Han2024ParameterEfficient"
+  },
+  {
+    "title": "Parameter-efficient fine-tuning of large-scale pre-trained language models",
+    "year": 2023,
+    "authors": [
+      "Ning Ding",
+      "Yujia Qin",
+      "Guang Yang",
+      "Fuchao Wei",
+      "Zonghan Yang",
+      "Yusheng Su",
+      "Shengding Hu",
+      "Yulin Chen",
+      "Chi-Min Chan",
+      "Weize Chen",
+      "Jing Yi",
+      "Weilin Zhao",
+      "Xiaozhi Wang",
+      "Zhiyuan Liu",
+      "Hai-Tao Zheng",
+      "Jianfei Chen",
+      "Yang Liu",
+      "Jie Tang",
+      "Juanzi Li",
+      "Maosong Sun"
+    ],
+    "venue": "Nature Machine Intelligence",
+    "doi": "10.1038/s42256-023-00626-4",
+    "abstract": "With the prevalence of pre-trained language models (PLMs) and the pre-training–fine-tuning paradigm, it has been continuously shown that larger models tend to yield better performance. However, as PLMs scale up, fine-tuning and storing all the parameters is prohibitively costly and eventually becomes practically infeasible. This necessitates a new branch of research focusing on the parameter-efficient adaptation of PLMs, which optimizes a small portion of the model parameters while keeping the rest fixed, drastically cutting down computation and storage costs. In general, it demonstrates that large-scale models could be effectively stimulated by the optimization of a few parameters. Despite the various designs, here we discuss and analyse the approaches under a more consistent and accessible term ‘delta-tuning’, where ‘delta’ a mathematical notation often used to denote changes, is borrowed to refer to the portion of parameters that are ‘changed’ during training. We formally describe the problem and propose a unified categorization criterion for existing delta-tuning methods to explore their correlations and differences. We also discuss the theoretical principles underlying the effectiveness of delta-tuning and interpret them from the perspectives of optimization and optimal control. Furthermore, we provide a holistic empirical study on over 100 natural language processing tasks and investigate various aspects of delta-tuning. With comprehensive study and analysis, our research demonstrates the theoretical and practical properties of delta-tuning in the adaptation of PLMs.",
+    "found_in_section": "survey",
+    "reason": "keep: parameter-efficient fine-tuning of large pretrained LMs (delta tuning)",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Ding2023ParameterEfficient"
+  },
+  {
+    "title": "Modeling Romanized Hindi and Bengali: Dataset Creation and Multilingual LLM Integration",
+    "year": 2025,
+    "authors": [
+      "Kanchon Gharami",
+      "Quazi Sarwar Muhtaseem",
+      "Deepti Gupta",
+      "Lavanya Elluri",
+      "Shafika Showkat Moni"
+    ],
+    "venue": "2025 IEEE International Conference on Big Data (BigData)",
+    "doi": "10.1109/bigdata66926.2025.11401059",
+    "arxiv_id": "2511.22769",
+    "abstract": "The development of robust transliteration techniques to enhance the effectiveness of transforming Romanized scripts into native scripts is crucial for Natural Language Processing tasks, including sentiment analysis, speech recognition, information retrieval, and intelligent personal assistants. Despite significant advancements, state-of-the-art multilingual models still face challenges in handling Romanized script, where the Roman alphabet is adopted to represent the phonetic structure of diverse languages. Within the South Asian context, where the use of Romanized script for Indo-Aryan languages is widespread across social media and digital communication platforms, such usage continues to pose significant challenges for cutting-edge multilingual models. While a limited number of transliteration datasets and models are available for Indo-Aryan languages, they generally lack sufficient diversity in pronunciation and spelling variations, adequate code-mixed data for large language model (LLM) training, and low-resource adaptation. To address this research gap, we introduce a novel transliteration dataset for two popular Indo-Aryan languages, Hindi and Bengali, which are ranked as the 3rd and 7th most spoken languages worldwide. Our dataset comprises nearly 1.8 million Hindi and 1 million Bengali transliteration pairs. In addition to that, we pre-train a custom multilingual seq2seq LLM based on Marian architecture using the developed dataset. Experimental results demonstrate significant improvements compared to existing relevant models in terms of BLEU and CER metrics.",
+    "found_in_section": "survey",
+    "reason": "keep: romanised Hindi and Bengali dataset and multilingual LLMs",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Gharami2025ModelingRomanized"
+  },
+  {
+    "title": "BanglaTLit: A Benchmark Dataset for Back-Transliteration of Romanized Bangla",
+    "year": 2024,
+    "authors": [
+      "Md Fahim",
+      "Fariha Tanjim Shifat",
+      "Fabiha Haider",
+      "Deeparghya Dutta Barua",
+      "MD Sakib Ul Rahman Sourove",
+      "Md Farhan Ishmam",
+      "Md Farhad Alam Bhuiyan"
+    ],
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+    "doi": "10.18653/v1/2024.findings-emnlp.859",
+    "abstract": "Low-resource languages like Bangla are severely limited by the lack of datasets. Romanized Bangla texts are ubiquitous on the internet, offering a rich source of data for Bangla NLP tasks and extending the available data sources. However, due to the informal nature of romanized text, they often lack the structure and consistency needed to provide insights. We address these challenges by proposing: (1) BanglaTLit, the large-scale Bangla transliteration dataset consisting of 42.7k samples, (2) BanglaTLit-PT, a pre-training corpus on romanized Bangla with 245.7k samples, (3) encoders further-pretrained on BanglaTLit-PT achieving state-of-the-art performance in several romanized Bangla classification tasks, and (4) multiple back-transliteration baseline methods, including a novel encoder-decoder architecture using further pre-trained encoders. Our results show the potential of automated Bangla back-transliteration in utilizing the untapped sources of romanized Bangla to enrich this language. The code and datasets are publicly available: https://github.com/farhanishmam/BanglaTLit.",
+    "found_in_section": "survey",
+    "reason": "keep: back-transliteration of romanised Bangla (normalisation front-end)",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Fahim2024BanglatlitBenchmark"
+  },
+  {
+    "title": "Sentiment Analysis of Transliterated Hindi and Marathi Using Lexicon-Enriched Transformer Models",
+    "year": 2025,
+    "authors": [
+      "Rishikesh Janardan Sutar",
+      "Kamalakar Ravindra Desai"
+    ],
+    "venue": "International Journal of Environmental Sciences",
+    "doi": "10.64252/atdz1d85",
+    "abstract": "This research introduces a structured approach for sentiment analysis in transliterated Hindi and Marathi, two low-resource Indian languages, through a combination of lexicon-driven data generation and enhanced transformer-based modeling. We began by manually curating sentiment lexicons from two authoritative bilingual dictionaries as Oxford Hindi-English and SalaamChaus Marathi-English, selecting 13,231 Hindi and 9,712 Marathi sentiment-bearing words. Each word was manually annotated with a sentiment weight. To address spelling variability in transliterated text, extensive variant forms were generated (176,755 for Hindi, 159,804 for Marathi). Using these, 53,211 Hindi and 30,659 Marathi synthetic sentences were created, with sentence-level sentiment scores derived by averaging the weights of the included sentiment words. We also created a parallel version of these datasets using publicly available Kaggle sentiment word lists for Hindi and Marathi. Sentence sentiment scores were recalculated based on the Kaggle weights, allowing direct performance comparisons between our manually curated lexicons and an external resource. Additionally, we extracted 11,679 transliterated Hindi comments from YouTube and annotated them with sentiment scores using both our dictionary-based resource and the Kaggle word list, producing two real-world evaluation sets. To evaluate sentiment classification, we fine-tuned transformer models as MuRIL, XLM-RoBERTa-base, XLM-RoBERTa-large, and IndicBERT, under two experimental setups. In the first, we integrated numerical linguistic features with each transformer model. In the second, we enhanced the models further by incorporating graph-based structural embeddings (via Node2Vec) and applied rank-based feature selection. Results show that our dictionary-based datasets significantly outperformed Kaggle-derived versions for Hindi, mixed Hindi-Marathi, and YouTube comments. For Marathi-only sentences, both resources performed comparably. Notably, incorporating graph embeddings and feature selection further improved accuracy, particularly for Marathi and YouTube datasets. This study highlights the impact of handcrafted lexical resources and structural augmentation in advancing sentiment analysis for underrepresented, transliterated languages.",
+    "found_in_section": "survey",
+    "reason": "keep: sentiment on transliterated Hindi/Marathi, closest analogue for romanised input",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Sutar2025SentimentAnalysis"
+  },
+  {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "year": 2021,
+    "authors": [
+      "Edward J. Hu",
+      "Yelong Shen",
+      "Phillip Wallis",
+      "Zeyuan Allen-Zhu",
+      "Yuanzhi Li",
+      "Shean Wang",
+      "Lu Wang",
+      "Weizhu Chen"
+    ],
+    "venue": "International Conference on Learning Representations",
+    "arxiv_id": "2106.09685",
+    "abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. We also provide an empirical investigation into rank-deficiency in language model adaptation, which sheds light on the efficacy of LoRA. We release a package that facilitates the integration of LoRA with PyTorch models and provide our implementations and model checkpoints for RoBERTa, DeBERTa, and GPT-2 at https://github.com/microsoft/LoRA.",
+    "found_in_section": "survey",
+    "reason": "keep (seminal): LoRA, the adaptation method the toy project uses",
+    "label": "peer-reviewed",
+    "seminal": true,
+    "verified_by": [
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Hu2021LoraLow"
+  },
+  {
+    "title": "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+    "year": 2023,
+    "authors": [
+      "Mojtaba Valipour",
+      "Mehdi Rezagholizadeh",
+      "Ivan Kobyzev",
+      "Ali Ghodsi"
+    ],
+    "venue": "Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics",
+    "doi": "10.18653/v1/2023.eacl-main.239",
+    "arxiv_id": "2210.07558",
+    "abstract": "With the ever-growing size of pretrained models (PMs), fine-tuning them has become more expensive and resource-hungry. As a remedy, low-rank adapters (LoRA) keep the main pretrained weights of the model frozen and just introduce some learnable truncated SVD modules (so-called LoRA blocks) to the model. While LoRA blocks are parameter-efficient, they suffer from two major problems: first, the size of these blocks is fixed and cannot be modified after training (for example, if we need to change the rank of LoRA blocks, then we need to re-train them from scratch); second, optimizing their rank requires an exhaustive search and effort. In this work, we introduce a dynamic low-rank adaptation (DyLoRA) technique to address these two problems together. Our DyLoRA method trains LoRA blocks for a range of ranks instead of a single rank by sorting the representation learned by the adapter module at different ranks during training. We evaluate our solution on different natural language understanding (GLUE benchmark) and language generation tasks (E2E, DART and WebNLG) using different pretrained models such as RoBERTa and GPT with different sizes. Our results show that we can train dynamic search-free models with DyLoRA at least 4 to 7 times (depending to the task) faster than LoRA without significantly compromising performance. Moreover, our models can perform consistently well on a much larger range of ranks compared to LoRA.",
+    "found_in_section": "survey",
+    "reason": "keep: dynamic LoRA rank selection, related to the rank ablation",
+    "label": "peer-reviewed",
+    "seminal": false,
+    "verified_by": [
+      "crossref_doi",
+      "crossref",
+      "arxiv"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "citation_key": "Valipour2023DyloraParameter"
+  },
+  {
+    "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+    "year": 2020,
+    "authors": [
+      "Alexis Conneau",
+      "Kartikay Khandelwal",
+      "Naman Goyal",
+      "Vishrav Chaudhary",
+      "Guillaume Wenzek",
+      "Francisco Guzmán",
+      "Edouard Grave",
+      "Myle Ott",
+      "Luke Zettlemoyer",
+      "Veselin Stoyanov"
+    ],
+    "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+    "doi": "10.18653/v1/2020.acl-main.747",
+    "arxiv_id": "1911.02116",
+    "abstract": "This paper shows that pretraining multilingual language models at scale leads to significant performance gains for a wide range of cross-lingual transfer tasks. We train a Transformer-based masked language model on one hundred languages, using more than two terabytes of filtered CommonCrawl data. Our model, dubbed XLM-R, significantly outperforms multilingual BERT (mBERT) on a variety of cross-lingual benchmarks, including +14.6% average accuracy on XNLI, +13% average F1 score on MLQA, and +2.4% F1 score on NER. XLM-R performs particularly well on low-resource languages, improving 15.7% in XNLI accuracy for Swahili and 11.4% for Urdu over previous XLM models. We also present a detailed empirical analysis of the key factors that are required to achieve these gains, including the trade-offs between (1) positive transfer and capacity dilution and (2) the performance of high and low resource languages at scale. Finally, we show, for the first time, the possibility of multilingual modeling without sacrificing per-language performance; XLM-R is very competitive with strong monolingual models on the GLUE and XNLI benchmarks. We will make our code, data and models publicly available.",
+    "found_in_section": "survey",
+    "reason": "keep (seminal): XLM-R, the encoder the toy project uses",
+    "label": "peer-reviewed",
+    "seminal": true,
+    "verified_by": [
+      "crossref_doi",
+      "arxiv"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "citation_key": "Conneau2020UnsupervisedCross"
+  }
+]

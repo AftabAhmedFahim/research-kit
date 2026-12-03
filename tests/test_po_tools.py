@@ -230,3 +230,31 @@ def test_crossref_doi_record_and_lookup_with_doi(monkeypatch):
     assert res["crossref_doi"] is None and res["errors"][0].startswith("crossref_doi:")  # recorded, not raised
     assert po.lookup_exit_code({"crossref_doi": {"status": "verified"}, "crossref": None, "arxiv": None,
                                 "errors": []}) == 0
+
+
+@pytest.mark.parametrize("query,found,expected", [
+    ("Attention Is All You Need", "Attention is all you need.", "verified"),
+    ("Unsupervised Cross-lingual Representation Learning at Scale",
+     "Unsupervised Cross-Lingual Representation Learning", "check"),      # the real trap seen in the dry run
+    ("BERT", "BERT: Pre-training of Deep Bidirectional Transformers", "check"),
+    ("Attention Is All You Need", "Is Attention All You Need?", "check"),
+])
+def test_title_status(query, found, expected):
+    assert po.title_status(query, found, po.ratio(query, found)).startswith(expected)
+
+
+def test_lookup_flags_conflicting_sources():
+    def cr(t, y, c):
+        return {"source": "crossref", "match": 92, "title": "Unsupervised Cross-Lingual Representation Learning"}
+
+    def ax(t, y, c):
+        return {"source": "arxiv", "match": 100, "title": "Unsupervised Cross-lingual Representation Learning at Scale"}
+
+    res = po.lookup("Unsupervised Cross-lingual Representation Learning at Scale", sources=(("crossref", cr), ("arxiv", ax)))
+    assert res["crossref"]["status"].startswith("check") and res["arxiv"]["status"] == "verified"
+    assert "conflict" in res
+
+
+def test_make_key_folds_accents():
+    assert po.make_key({"authors": ["Josip Jukić"], "year": 2023, "title": "Écoles et Modèles"}, set()) == \
+        "Jukic2023EcolesEt"

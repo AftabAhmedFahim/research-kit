@@ -36,7 +36,7 @@ Resuming? Continue from the first unchecked task below.
 - [x] 3.6 Pilot mode `survey`
 - [x] 3.7 Pilot mode `write`
 - [x] 3.8 `examples/toy-project/` (SYNTHETIC)
-- [ ] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
+- [x] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
 - [x] 3.10 `docs/dev/FEEDBACK.md`
 - [ ] 3.11 Session 1 handoff
 
@@ -138,6 +138,8 @@ Resuming? Continue from the first unchecked task below.
 - **Upstream intake by subagents.** Phase 2.3 used four read-only background subagents (one per group of three modes), as plan §0.8 allows; each checked per-skill licenses and wrote notes that were merged into `docs/dev/sources.md`. Licensing exclusions found during intake are listed at the top of sources.md (ARIS paper-write/plan/figure credit ARS; part of an ARIS citation file is adapted from Anthropic's Claude Science skill; Ar9av's autorater prompt wording is a verbatim paper appendix; claude-scholar nature-polishing has no usable license).
 - **`hf-llm-trainer` does not exist** in huggingface/skills at the pinned SHA; `trl-training` is used for `experiment` instead.
 - **Venue templates default to camera-ready.** The paper-orchestra CVPR template loads `cvpr` without `[review]` (non-anonymous), and other vendored kits ship `[final]`. `po_tools.py gates` gained a preamble review-mode check and a `--camera-ready` switch; the seed's anonymity regex only scanned the body.
+- **SYNTHETIC mark on JSON.** JSON can't carry a header line, and `registry.json` must stay a plain list for `po_tools.py bib`. The validator accepts a `.json` file under `examples/` when a README.md in its folder or an ancestor starts with the mark. Every other file carries the mark in its first lines.
+- **Survey dry run fixes (2026-12-03).** The dry run found four bugs (arXiv stopwords, a Crossref title-search miss, a 92-rounding prefix near-miss, accent-stripped keys); all fixed with tests. `po_tools.py lookup` gained `--doi`, prefix demotion to `check` and a `conflict` note. These only ever demote or add evidence; the seed's >= 92 / `check` rule is unchanged. Details in docs/TESTING.md section 2.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
 
 ## Blockers

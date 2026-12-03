@@ -30,6 +30,7 @@ import re
 import shutil
 import subprocess
 import sys
+import unicodedata
 import urllib.parse
 import urllib.request
 from difflib import SequenceMatcher
@@ -160,11 +161,31 @@ def lookup(title, year=None, cutoff=None, sources=None, doi=None):
             hit = fn(title, year, cutoff)
             if hit:
                 hit.pop("_rank", None)
-                hit["status"] = "verified" if hit["match"] >= VERIFIED_AT else "check: confirm authors/year before using"
+                hit["status"] = title_status(title, hit["title"], hit["match"])
             out[name] = hit
         except Exception as ex:  # network refused, timeout, parse error
             out["errors"].append(f"{name}: {type(ex).__name__}: {ex}")
+    cr, ax = out.get("crossref"), out.get("arxiv")
+    if cr and ax and _title_words(cr["title"]) != _title_words(ax["title"]):
+        out["conflict"] = ("crossref and arxiv returned different papers; use only the hit whose title, "
+                           "first author and year match the candidate")
     return out
+
+
+def _title_words(s):
+    return re.sub(r"[^a-z0-9 ]", " ", (s or "").lower()).split()
+
+
+def title_status(query, found, match):
+    """>= 92 is verified, except when one title is a strict word-prefix of the other
+    ("... Representation Learning" vs "... Representation Learning at Scale"), which is
+    usually a different paper (a tutorial, a workshop version, a follow-up)."""
+    if match < VERIFIED_AT:
+        return "check: confirm authors/year before using"
+    q, f = _title_words(query), _title_words(found)
+    if q != f and (f[:len(q)] == q or q[:len(f)] == f):
+        return "check: one title extends the other; likely a different paper"
+    return "verified"
 
 
 def lookup_exit_code(res):
@@ -177,10 +198,15 @@ def lookup_exit_code(res):
 
 
 # ------------------------------------------------------------------ bibliography
+def _ascii(s):
+    """Fold accents for keys: 'Jukić' -> 'Jukic'."""
+    return "".join(c for c in unicodedata.normalize("NFKD", s or "") if not unicodedata.combining(c))
+
+
 def make_key(p, used):
     authors = [a for a in (p.get("authors") or []) if a and a.strip()]
-    last = re.sub(r"[^A-Za-z]", "", authors[0].split()[-1] if authors else "Anon") or "Anon"
-    words = [w for w in re.findall(r"[A-Za-z0-9]+", p.get("title", "")) if w.lower() not in STOP][:2]
+    last = re.sub(r"[^A-Za-z]", "", _ascii(authors[0].split()[-1]) if authors else "Anon") or "Anon"
+    words = [w for w in re.findall(r"[A-Za-z0-9]+", _ascii(p.get("title", ""))) if w.lower() not in STOP][:2]
     key = f"{last}{p.get('year') or ''}{''.join(w.capitalize() for w in words)}"
     base, i = key, 2
     while key in used:

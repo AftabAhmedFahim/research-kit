@@ -1,5 +1,6 @@
 """Unit tests for scripts/search.py (no network: every HTTP call is faked)."""
 import json
+import re
 import urllib.error
 import urllib.parse
 
@@ -174,3 +175,11 @@ def test_cli_rejects_bad_arguments():
         with pytest.raises(SystemExit) as ex:
             s.main(argv, get=FakeGet(), sleep=lambda _: None, env={})
         assert ex.value.code == 2
+
+
+def test_parse_arxiv_live_recording():
+    recs = s.parse_arxiv(fixture("search", "arxiv_lora_live.xml"))
+    assert len(recs) == 2
+    for r in recs:
+        assert re.match(r"^\d{4}\.\d{4,5}$", r["ids"]["arxiv"]) and r["year"] and r["authors"] and r["abstract"]
+        assert r["url"] == f"https://arxiv.org/abs/{r['ids']['arxiv']}"
