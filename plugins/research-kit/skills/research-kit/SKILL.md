@@ -19,7 +19,7 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 | mode | use it when | file |
 |---|---|---|
 | idea | find a research gap, novelty-check candidate ideas, write a proposal (coming in v0.1.0) | `modes/idea.md` |
-| survey | run a verified literature survey or draft related work (coming in v0.1.0) | `modes/survey.md` |
+| survey | run a verified literature survey or draft related work | `modes/survey.md` |
 | read | deep-read one paper into structured notes and a reproduction checklist (coming in v0.1.0) | `modes/read.md` |
 | dataset | design, annotate, document or publish a dataset (coming in v0.1.0) | `modes/dataset.md` |
 | experiment | plan, run, log or analyse experiments and ablations (coming in v0.1.0) | `modes/experiment.md` |

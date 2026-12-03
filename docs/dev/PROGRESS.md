@@ -32,8 +32,8 @@ Resuming? Continue from the first unchecked task below.
 - [x] 3.2 Router `SKILL.md` listing all 12 modes
 - [x] 3.3 `scripts/po_tools.py` (help, version, exit codes) + tests
 - [x] 3.4 `scripts/search.py` + fixtures + tests
-- [ ] 3.5 Full validator
-- [ ] 3.6 Pilot mode `survey`
+- [x] 3.5 Full validator
+- [x] 3.6 Pilot mode `survey`
 - [ ] 3.7 Pilot mode `write`
 - [x] 3.8 `examples/toy-project/` (SYNTHETIC)
 - [ ] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`

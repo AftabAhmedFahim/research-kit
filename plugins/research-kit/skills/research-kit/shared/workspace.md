@@ -10,6 +10,7 @@ research/
   idea.md                method and contributions: the input to write                           (idea / user)
   experimental_log.md    setup, hardware, seeds, EVERY number, ablations, failures              (experiment)
   lit/
+    query_plan.md        scope, inclusion/exclusion criteria, queries, sources, years           (survey)
     search_log.jsonl     one line per search (search.py --log, or web searches logged by hand)  (survey / idea)
     candidates.json      every candidate paper with its screening decision                      (survey)
     registry.json        verified papers only: the input to po_tools.py bib                     (survey / cite)
