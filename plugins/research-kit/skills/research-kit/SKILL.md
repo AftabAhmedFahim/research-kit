@@ -24,7 +24,7 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 | dataset | design, annotate, document or publish a dataset (coming in v0.1.0) | `modes/dataset.md` |
 | experiment | plan, run, log or analyse experiments and ablations (coming in v0.1.0) | `modes/experiment.md` |
 | kaggle | work a Kaggle competition: CV, baseline, submissions, writeup (coming in v0.1.0) | `modes/kaggle.md` |
-| write | turn an idea and an experiment log into a compiled LaTeX paper (coming in v0.1.0) | `modes/write.md` |
+| write | turn an idea and an experiment log into a compiled LaTeX paper | `modes/write.md` |
 | figures | make publication figures from the experiment log (coming in v0.1.0) | `modes/figures.md` |
 | review | simulate peer review of a compiled paper (coming in v0.1.0) | `modes/review.md` |
 | revise | turn reviews into revisions and a point-by-point rebuttal (coming in v0.1.0) | `modes/revise.md` |
