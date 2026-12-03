@@ -1,0 +1,42 @@
+name: Upstream watch
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Compare pinned SHAs with upstream HEADs
+        id: check
+        run: |
+          set +e
+          python tools/upstream_watch.py --out body.md
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" = "2" ]; then echo "::error::no upstream could be checked"; exit 1; fi
+      - name: Open or update the single tracking issue
+        if: steps.check.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Upstream changes to review
+        run: |
+          gh label create upstream --color BFD4F2 --description "Upstream skill repositories changed" --force
+          num=$(gh issue list --state open --label upstream --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file body.md
+            echo "updated issue #$num"
+          else
+            gh issue create --title "$TITLE" --label upstream --body-file body.md
+          fi

@@ -1,0 +1,42 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Tag must match plugin.json and SKILL.md versions
+        run: |
+          v=$(python -c "import json;print(json.load(open('plugins/research-kit/.claude-plugin/plugin.json'))['version'])")
+          if [ "v$v" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match plugin.json version v$v"; exit 1
+          fi
+      - name: Validate and test
+        run: |
+          python -m pip install --upgrade pip pytest
+          python tools/validate_skill.py
+          python -m pytest -q
+      - name: Build ZIP and SHA256SUMS
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          python tools/build_zip.py
+          unzip -l dist/research-kit.zip | head -n 20
+          cat dist/SHA256SUMS
+      - name: Release notes from CHANGELOG.md
+        run: python tools/changelog_section.py "${GITHUB_REF_NAME#v}" > notes.md
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/research-kit.zip dist/SHA256SUMS \
+            --title "research-kit $GITHUB_REF_NAME" --notes-file notes.md --verify-tag

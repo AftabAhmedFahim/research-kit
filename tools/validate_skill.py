@@ -255,7 +255,8 @@ def check_links(root, rep):
 
 
 def check_script_refs(skill_dir, rep):
-    pat = re.compile(r"(?:SKILL_DIR/)?(scripts/[A-Za-z0-9_./-]+\.py)")
+    # SKILL_DIR/scripts/x.py, or a standalone scripts/x.py; not upstream paths like owner/repo@sha:skills/a/scripts/x.py
+    pat = re.compile(r"(?:SKILL_DIR/|(?<![\w/:.@-]))(scripts/[A-Za-z0-9_./-]+\.py)")
     for path in walk_files(skill_dir):
         if not path.endswith(".md"):
             continue

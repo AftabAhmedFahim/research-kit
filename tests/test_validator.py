@@ -80,6 +80,11 @@ def test_disallowed_frontmatter_key_fails(tmp_path, capsys):
     assert "keys the Claude app rejects" in capsys.readouterr().out
 
 
+def test_upstream_script_paths_are_not_kit_scripts(tmp_path):
+    text = GOOD_MODE + "\nSources: `owner/repo@abc1234:skills/x/scripts/upstream_tool.py` (MIT)\n"
+    assert vs.main(["--root", _mini_repo(tmp_path, text), "--quiet"]) == 0
+
+
 def test_broken_link_and_missing_script_fail(tmp_path, capsys):
     text = GOOD_MODE + "\nSee [x](../shared/nope.md) and run SKILL_DIR/scripts/ghost.py\n"
     assert vs.main(["--root", _mini_repo(tmp_path, text)]) == 1
