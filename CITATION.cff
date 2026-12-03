@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use research-kit in your work, please cite it as below."
+title: "research-kit: one research skill with 12 modes for ML/NLP/CV teams"
+type: software
+authors:
+  - family-names: "Fahim"
+    given-names: "Aftab Ahmed"
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/AftabAhmedFahim/research-kit"
+url: "https://github.com/AftabAhmedFahim/research-kit"
+keywords:
+  - agent-skills
+  - claude-skills
+  - research
+  - academic-writing
+  - latex
+  - literature-review

@@ -1,0 +1,30 @@
+name: Mode request or improvement
+description: Propose a new mode, or a change to an existing one
+labels: [mode-request]
+body:
+  - type: input
+    id: mode
+    attributes:
+      label: Mode
+      description: An existing mode to improve, or a name for a new one
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What research task should it handle?
+      description: Three or more example requests a user would type.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources to adapt (optional)
+      description: Repositories or papers whose rules would help. Include each one's license; we can only adapt permissively licensed material (MIT, Apache-2.0, BSD...).
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Integrity
+      options:
+        - label: The proposal never invents results, numbers or citations, and keeps the user in charge of uploads and submissions.
+          required: true

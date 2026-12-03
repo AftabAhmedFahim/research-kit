@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in research-kit doesn't work as documented
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Claude Code (plugin)
+        - Claude Code (installed with install.sh / install.ps1)
+        - Claude app (ZIP upload)
+        - Another agent
+        - Installer
+        - A script run directly (po_tools.py / search.py)
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Mode
+      description: Which mode was running, if any (e.g. survey, write)
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Output of `python3 <skill>/scripts/po_tools.py version`, or the release tag"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the exact command or prompt. Remove anything private (tokens, unpublished results).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or error messages
+      render: text

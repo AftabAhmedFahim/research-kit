@@ -1,0 +1,41 @@
+# Manual trigger cases: does a plain-language request reach the right research-kit mode?
+# Run by hand (not in CI), e.g. with Claude Code headless:
+#   claude -p --plugin-dir ./plugins/research-kit "<prompt>  (Before doing anything, state which research-kit mode you will use and stop.)"
+# Record results in docs/TESTING.md, section "Manual trigger cases".
+cases:
+  - {mode: idea, prompt: "I have one 16 GB GPU and three months. Help me find a research idea on low-resource Bengali NLP that is actually novel."}
+  - {mode: idea, prompt: "Check whether anyone has already done contrastive pretraining for Bangla speech-to-text alignment, and turn it into a proposal if not."}
+  - {mode: idea, prompt: "Brainstorm and score five thesis topics on efficient vision transformers for medical images."}
+  - {mode: survey, prompt: "Find the related work on parameter-efficient fine-tuning for multilingual encoders, 2021-2025, only real papers."}
+  - {mode: survey, prompt: "Do a literature review on hallucination detection in LLMs for my thesis chapter."}
+  - {mode: survey, prompt: "What has been published on code-mixed sentiment analysis? I need a bibliography."}
+  - {mode: read, prompt: "Deep-read arXiv 2106.09685 and give me a reproduction checklist."}
+  - {mode: read, prompt: "Summarise this paper's method with its equations and tell me what hyperparameters I'd need to reimplement it."}
+  - {mode: read, prompt: "Read the LoRA paper carefully and write structured notes I can reuse."}
+  - {mode: dataset, prompt: "We collected 8,000 Bangla product reviews. Help us write annotation guidelines and plan inter-annotator agreement."}
+  - {mode: dataset, prompt: "Write a datasheet and a Hugging Face dataset card for our Banglish hate-speech corpus."}
+  - {mode: dataset, prompt: "Make train/dev/test splits for my dataset without leakage and get it ready to publish on the Hub."}
+  - {mode: experiment, prompt: "Plan the ablations for my LoRA rank study and write the training scripts."}
+  - {mode: experiment, prompt: "I ran three seeds of each config; compute mean and std and tell me if the difference is significant."}
+  - {mode: experiment, prompt: "Log these runs properly in my experiment log with the artifact paths."}
+  - {mode: kaggle, prompt: "Help me get started on the Kaggle competition 'llm-classification-finetuning': CV scheme and a baseline."}
+  - {mode: kaggle, prompt: "My Kaggle CV and public LB disagree a lot. What's wrong with my validation?"}
+  - {mode: kaggle, prompt: "Write up our Kaggle solution after the competition ended."}
+  - {mode: write, prompt: "Turn research/idea.md and research/experimental_log.md into an ACL short paper and compile it."}
+  - {mode: write, prompt: "Write the CVPR submission from our results, double-blind."}
+  - {mode: write, prompt: "Draft the full paper in the ICLR template from my notes and logs."}
+  - {mode: figures, prompt: "Make publication-quality plots of the rank ablation from my experiment log."}
+  - {mode: figures, prompt: "Create a colorblind-safe bar chart with error bars for Table 2 and save it as PDF."}
+  - {mode: figures, prompt: "My figures are unreadable at column width; redo them properly."}
+  - {mode: review, prompt: "Review my paper as a harsh NeurIPS reviewer before we submit."}
+  - {mode: review, prompt: "Simulate the ARR reviews and a meta-review for research/paper/main.pdf."}
+  - {mode: review, prompt: "What would reviewers attack in this draft? Give me a prioritized fix list."}
+  - {mode: revise, prompt: "We got our ACL reviews back. Help me write the rebuttal and plan the revisions."}
+  - {mode: revise, prompt: "Here are the three reviewer comments; split them into points and draft a response within the 5000-character limit."}
+  - {mode: revise, prompt: "Address reviewer 2's concerns in the paper and write the point-by-point reply."}
+  - {mode: cite, prompt: "Check every reference in my refs.bib is real and has the right venue."}
+  - {mode: cite, prompt: "Audit my paper: is every claim backed by a result, a figure or a citation?"}
+  - {mode: cite, prompt: "Some of my citations might be hallucinated. Verify them."}
+  - {mode: polish, prompt: "Polish the introduction of my paper; it sounds like ChatGPT wrote it."}
+  - {mode: polish, prompt: "Tighten the academic tone of section 3 without changing any numbers or citations."}
+  - {mode: polish, prompt: "Remove filler and overclaiming from my abstract and show me a diff."}
