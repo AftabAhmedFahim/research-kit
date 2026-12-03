@@ -215,3 +215,18 @@ def test_bib_custom_file_name(tmp_path):
     reg.write_text(json.dumps([{"title": "T", "authors": ["A B"], "year": 2020, "venue": "ACL"}]), encoding="utf-8")
     assert po.main(["bib", str(reg), str(tmp_path), "--bib", "refs.bib"]) == 0
     assert (tmp_path / "refs.bib").exists() and not (tmp_path / "references.bib").exists()
+
+
+def test_crossref_doi_record_and_lookup_with_doi(monkeypatch):
+    def offline(url, timeout=15):
+        raise ConnectionRefusedError("offline test")
+    monkeypatch.setattr(po, "_get", offline)
+    item = json.loads(fixture("lookup", "crossref_attention.json"))["message"]["items"][0]
+    payload = json.dumps({"status": "ok", "message": item})
+    hit = po.parse_crossref_doi(payload, item["title"][0], None, None)
+    assert hit["match"] == 100 and hit["source"] == "crossref"
+    res = po.lookup("Some Title", doi="10.1/x",
+                    sources=(("crossref", lambda *a: None), ("arxiv", lambda *a: None)))
+    assert res["crossref_doi"] is None and res["errors"][0].startswith("crossref_doi:")  # recorded, not raised
+    assert po.lookup_exit_code({"crossref_doi": {"status": "verified"}, "crossref": None, "arxiv": None,
+                                "errors": []}) == 0

@@ -37,7 +37,7 @@ If the topic is as broad as "machine learning" or "NLP", ask the user to narrow 
    - the sources to use: OpenAlex and arXiv always; DBLP for CS venues; Semantic Scholar if reachable.
    Show the plan to the user in a few lines and carry on unless they object.
 
-2. **Search** with `SKILL_DIR/scripts/search.py`, one query and one source per call, sequentially:
+2. **Search** with `SKILL_DIR/scripts/search.py`, one query and one source per call, sequentially (a source that is blocked or rate-limited on the first query is skipped for the rest of the run and named in the report):
    ```
    python3 SKILL_DIR/scripts/search.py openalex "<query>" --max 25 --from <Y1> --to <Y2> --json --log research/lit/search_log.jsonl
    python3 SKILL_DIR/scripts/search.py arxiv    "<query>" --max 25 --from <Y1> --to <Y2> --json --log research/lit/search_log.jsonl
@@ -59,11 +59,11 @@ If the topic is as broad as "machine learning" or "NLP", ask the user to narrow 
 
 5. **Verify** every kept paper, sequentially (about 3 s apart):
    ```
-   python3 SKILL_DIR/scripts/po_tools.py lookup "<exact title>" --year <Y> --cutoff <YYYY-MM>
+   python3 SKILL_DIR/scripts/po_tools.py lookup "<exact title>" --year <Y> --cutoff <YYYY-MM> [--doi <DOI>]
    ```
-   Apply [../shared/citations.md](../shared/citations.md):
+   Pass `--doi` whenever the candidate has one: Crossref's title search can rank a near-miss title above the real paper, and the DOI record settles it. Apply [../shared/citations.md](../shared/citations.md):
    - `verified` (≥ 92) → accept.
-   - `check` → accept only after confirming first author and year match the candidate; otherwise drop with a reason.
+   - `check` → accept only after confirming the found title, first author and year are the candidate's. A `check` hit is often a *different* paper with a similar title (e.g. "Neural Architecture Search for Parameter-Efficient Fine-tuning..." for "Parameter-efficient fine-tuning of large-scale..."): then retry with `--doi`, or drop with a reason.
    - no hit, or exit code 2 → confirm through another source (OpenAlex/S2 record, publisher or arXiv page) and record `verified_by`; if nothing confirms it, keep it in `candidates.json` with `status: "check"` and a reason, out of the survey and out of `refs.bib`. Never delete it silently.
    - If more than 20% of the kept papers end up unconfirmed, the queries are pulling noise: say so, narrow the queries, and re-run before going on.
    Prefer the published version over the arXiv preprint when both exist (see citations.md).

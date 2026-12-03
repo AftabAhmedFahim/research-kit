@@ -2,7 +2,7 @@
 """research-kit paper tools: citation lookup, BibTeX building, LaTeX compile, pre-submission gates.
 
 Usage:
-  po_tools.py lookup "<title>" [--year Y] [--cutoff YYYY-MM]  Crossref + arXiv, prints JSON
+  po_tools.py lookup "<title>" [--year Y] [--cutoff YYYY-MM] [--doi DOI]   Crossref + arXiv, prints JSON
   po_tools.py match "<candidate title>" "<found title>"        fuzzy title ratio 0-100
   po_tools.py bib registry.json OUTDIR [--bib refs.bib]       -> OUTDIR/references.bib, citation_map.json
   po_tools.py compile DIR [main.tex]                           latexmk -> main.pdf, prints issues
@@ -136,10 +136,25 @@ def arxiv(title, year, cutoff):
                        title, year, cutoff)
 
 
-def lookup(title, year=None, cutoff=None, sources=None):
-    """Check a title against Crossref and arXiv. Never raises on network errors."""
-    sources = sources or (("crossref", crossref), ("arxiv", arxiv))
+def parse_crossref_doi(payload, title, year, cutoff):
+    """A single /works/{doi} record, scored against the expected title like a search hit."""
+    item = json.loads(payload)["message"]
+    return parse_crossref(json.dumps({"message": {"items": [item]}}), title, year, cutoff)
+
+
+def crossref_doi(doi, title, year, cutoff):
+    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi.strip(), safe="/")
+    return parse_crossref_doi(_get(url), title, year, cutoff)
+
+
+def lookup(title, year=None, cutoff=None, sources=None, doi=None):
+    """Check a title against Crossref and arXiv (and a known DOI). Never raises on network errors."""
+    sources = list(sources or (("crossref", crossref), ("arxiv", arxiv)))
+    if doi:
+        sources.insert(0, ("crossref_doi", lambda t, y, c: crossref_doi(doi, t, y, c)))
     out = {"query": title, "crossref": None, "arxiv": None, "errors": []}
+    if doi:
+        out["crossref_doi"] = None
     for name, fn in sources:
         try:
             hit = fn(title, year, cutoff)
@@ -153,7 +168,7 @@ def lookup(title, year=None, cutoff=None, sources=None):
 
 
 def lookup_exit_code(res):
-    hits = [h for h in (res.get("crossref"), res.get("arxiv")) if h]
+    hits = [h for h in (res.get("crossref_doi"), res.get("crossref"), res.get("arxiv")) if h]
     if any(h.get("status") == "verified" for h in hits):
         return 0
     if not hits and len(res.get("errors", [])) >= 2:
@@ -367,6 +382,7 @@ def build_parser():
     p.add_argument("title")
     p.add_argument("--year", type=int)
     p.add_argument("--cutoff", metavar="YYYY-MM", help="ignore papers published in or after this month")
+    p.add_argument("--doi", help="also check this DOI's Crossref record against the title")
     p = sub.add_parser("match", help="fuzzy title ratio 0-100")
     p.add_argument("candidate")
     p.add_argument("found")
@@ -408,7 +424,7 @@ def main(argv=None):
         if args.cutoff and not re.match(r"^\d{4}-\d{2}$", args.cutoff):
             print("po_tools: --cutoff must be YYYY-MM", file=sys.stderr)
             return 2
-        res = lookup(args.title, args.year, args.cutoff)
+        res = lookup(args.title, args.year, args.cutoff, doi=args.doi)
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return lookup_exit_code(res)
     try:

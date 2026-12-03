@@ -10,7 +10,9 @@ Run, for every candidate (one call per paper, sequentially):
 python3 SKILL_DIR/scripts/po_tools.py lookup "<exact title>" --year <Y> --cutoff <YYYY-MM>
 ```
 
-It queries Crossref and arXiv and prints JSON with one hit per source. Read the `status` of each:
+If the candidate already has a DOI (from OpenAlex, S2, DBLP or the user), add `--doi <DOI>`: the DOI's own Crossref record is checked against the title first, which catches papers that Crossref's title search ranks below near-miss titles.
+
+It queries Crossref and arXiv (and the DOI record) and prints JSON with one hit per source. Read the `status` of each:
 
 | Status | Meaning | Action |
 |---|---|---|

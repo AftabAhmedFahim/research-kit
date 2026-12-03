@@ -72,6 +72,10 @@ def test_build_requests():
     assert q["search_query"] == ["all:bengali AND all:sentiment AND submittedDate:[201901010000 TO 202412312359]"]
     assert q["max_results"] == ["5"] and "research-kit" in h["User-Agent"]
 
+    url, _ = s.build_request("arxiv", "Low-rank adaptation of large language models", 5)
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    assert q["search_query"] == ["all:Low-rank AND all:adaptation AND all:large AND all:language AND all:models"]
+
     url, h = s.build_request("openalex", "x", 3, 2020, None, {"OPENALEX_API_KEY": "k", "RESEARCH_KIT_MAILTO": "a@b.c"})
     q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
     assert q["filter"] == ["from_publication_date:2020-01-01"] and q["api_key"] == ["k"] and q["mailto"] == ["a@b.c"]

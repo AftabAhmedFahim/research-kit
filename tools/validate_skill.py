@@ -358,6 +358,16 @@ def check_synthetic(root, rep):
     for path in walk_files(ex):
         if path.lower().endswith((".png", ".pdf", ".zip", ".jpg")):
             continue
+        if path.lower().endswith(".json"):
+            # JSON has no comments: a README.md with the mark in this folder or an ancestor covers it.
+            d, covered = os.path.dirname(path), False
+            while os.path.abspath(d).startswith(os.path.abspath(ex)) and not covered:
+                readme = os.path.join(d, "README.md")
+                covered = os.path.exists(readme) and SYNTHETIC_MARK in "\n".join(read(readme).splitlines()[:3])
+                d = os.path.dirname(d)
+            if not covered:
+                rep.error(f"{os.path.relpath(path, root)}: JSON needs a README.md marked '{SYNTHETIC_MARK}' above it")
+            continue
         try:
             head = "\n".join(read(path).splitlines()[:3])
         except UnicodeDecodeError:

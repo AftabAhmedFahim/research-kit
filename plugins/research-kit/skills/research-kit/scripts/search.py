@@ -39,6 +39,7 @@ VERSION = "0.1.0"
 SOURCES = ("arxiv", "openalex", "s2", "dblp")
 MAX_RESULTS = 100
 RETRY_STATUS = (429, 500, 502, 503, 504)
+ARXIV_STOPWORDS = frozenset("a an and are as at be by for from in into is it of on or the to via with".split())
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV_NS = "{http://arxiv.org/schemas/atom}"
 S2_FIELDS = "title,year,authors,venue,externalIds,abstract,url,publicationDate"
@@ -101,7 +102,9 @@ def build_request(source, query, max_n, yfrom=None, yto=None, env=None):
     mailto = env.get("RESEARCH_KIT_MAILTO", "").strip()
     headers = {"User-Agent": user_agent(mailto)}
     if source == "arxiv":
-        words = re.findall(r"[\w-]+", query)
+        # arXiv ANDs every term, and a stopword term ("all:of") matches nothing, so drop them.
+        words = [w for w in re.findall(r"[\w-]+", query) if w.lower() not in ARXIV_STOPWORDS] \
+            or re.findall(r"[\w-]+", query)
         q = " AND ".join(f"all:{w}" for w in words) or "all:*"
         if yfrom or yto:
             q += f" AND submittedDate:[{yfrom or 1991}01010000 TO {yto or 2100}12312359]"
