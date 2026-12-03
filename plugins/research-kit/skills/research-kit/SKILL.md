@@ -26,8 +26,8 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 | kaggle | work a Kaggle competition: CV, baseline, submissions, writeup (coming in v0.1.0) | `modes/kaggle.md` |
 | write | turn an idea and an experiment log into a compiled LaTeX paper | `modes/write.md` |
 | figures | make publication figures from the experiment log (coming in v0.1.0) | `modes/figures.md` |
-| review | simulate peer review of a compiled paper (coming in v0.1.0) | `modes/review.md` |
-| revise | turn reviews into revisions and a point-by-point rebuttal (coming in v0.1.0) | `modes/revise.md` |
+| review | simulate peer review of a compiled paper | `modes/review.md` |
+| revise | turn reviews into revisions and a point-by-point rebuttal | `modes/revise.md` |
 | cite | audit a bibliography and the paper's claims against evidence (coming in v0.1.0) | `modes/cite.md` |
 | polish | edit for academic tone without changing meaning (coming in v0.1.0) | `modes/polish.md` |
 
