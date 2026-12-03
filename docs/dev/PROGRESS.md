@@ -38,12 +38,12 @@ Resuming? Continue from the first unchecked task below.
 - [x] 3.8 `examples/toy-project/` (SYNTHETIC)
 - [x] 3.9 Dry run `survey` on the toy topic; verified `refs.bib`; record in `docs/TESTING.md`
 - [x] 3.10 `docs/dev/FEEDBACK.md`
-- [ ] 3.11 Session 1 handoff
+- [x] 3.11 Session 1 handoff
 
 ### Session 2: Modes
 
 **Phase 4: Remaining modes**
-- [ ] 4.0 Apply `docs/dev/FEEDBACK.md`
+- [x] 4.0 Apply `docs/dev/FEEDBACK.md`
 - [ ] 4.1 Mode `cite`
 - [ ] 4.2 Mode `read`
 - [ ] 4.3 Mode `review`
@@ -145,3 +145,13 @@ Resuming? Continue from the first unchecked task below.
 ## Blockers
 
 - None open. (Resolved: project folder was read-only; see *Decisions*.)
+
+## Session 1 handoff (2026-12-03)
+
+**Built:** private repo `AftabAhmedFahim/research-kit` with CI green (Python 3.9 and 3.12 in containers, `claude plugin validate`). Marketplace + plugin manifests; the router `SKILL.md` (81 lines, all 12 modes listed, 10 marked "coming in v0.1.0"); six `shared/*.md` files; `scripts/po_tools.py` (lookup with `--doi`, match, bib with `--bib`, compile, gates with review-mode check and `--camera-ready`, keys, version) and `scripts/search.py` (arXiv, OpenAlex, S2, DBLP; `--log`; one-line fallback on blocked sources); `tools/validate_skill.py` (all §10.1 checks) and `tools/build_zip.py`; 94 offline tests; the upstream intake (`third_party/`, `docs/dev/sources.md`); pilot modes `survey` and `write` (+ `modes/write/` sub-files); the SYNTHETIC toy project with a real, verified survey dry run (28 references).
+
+**Decisions and deviations:** see the sections above (single-run build, folder ACL, CI containers, po_tools fixes, intake exclusions, JSON SYNTHETIC rule).
+
+**Known problems:** LaTeX isn't installed on the build machine, so `write` was not exercised end to end and the toy paper isn't compiled. DBLP (bot check) and Semantic Scholar (429) are unreachable from this network; arXiv was intermittently 403.
+
+**Next task:** 4.0 apply `docs/dev/FEEDBACK.md` (empty in this run), then 4.1 mode `cite`.
