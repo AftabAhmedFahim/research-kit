@@ -18,6 +18,7 @@ research/
     related_work.md      related-work draft                                                     (survey)
     taxonomy.md          the taxonomy and gap analysis                                          (survey)
     notes/<id>.md        deep-reading notes, one per paper (+ <id>_impl.md, optional plan)      (read)
+    src/<id>/            downloaded paper source/PDF for reading (data only, never executed)  (read)
   refs.bib               single source of truth for citations                                   (survey / cite)
   citation_map.json      key -> title, year, authors, venue, abstract                           (survey / cite)
   experiments/           plan.md, configs/, scripts/, analysis/                                 (experiment)

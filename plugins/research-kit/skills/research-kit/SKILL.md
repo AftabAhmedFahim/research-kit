@@ -20,7 +20,7 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 |---|---|---|
 | idea | find a research gap, novelty-check candidate ideas, write a proposal (coming in v0.1.0) | `modes/idea.md` |
 | survey | run a verified literature survey or draft related work | `modes/survey.md` |
-| read | deep-read one paper into structured notes and a reproduction checklist (coming in v0.1.0) | `modes/read.md` |
+| read | deep-read one paper into structured notes and a reproduction checklist | `modes/read.md` |
 | dataset | design, annotate, document or publish a dataset (coming in v0.1.0) | `modes/dataset.md` |
 | experiment | plan, run, log or analyse experiments and ablations (coming in v0.1.0) | `modes/experiment.md` |
 | kaggle | work a Kaggle competition: CV, baseline, submissions, writeup (coming in v0.1.0) | `modes/kaggle.md` |

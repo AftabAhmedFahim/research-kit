@@ -45,7 +45,7 @@ Resuming? Continue from the first unchecked task below.
 **Phase 4: Remaining modes**
 - [x] 4.0 Apply `docs/dev/FEEDBACK.md`
 - [x] 4.1 Mode `cite`
-- [ ] 4.2 Mode `read`
+- [x] 4.2 Mode `read`
 - [x] 4.3 Mode `review`
 - [x] 4.4 Mode `revise`
 - [ ] 4.5 Mode `polish`
