@@ -55,8 +55,8 @@ Resuming? Continue from the first unchecked task below.
 - [x] 4.9 Mode `dataset`
 - [x] 4.10 Mode `kaggle`
 - [x] 4.11 12 `commands/` files; remove the "coming in v0.1.0" marks
-- [ ] 4.12 `claude plugin details research-kit` shows 1 skill and 12 commands
-- [ ] 4.13 Session 2 handoff
+- [x] 4.12 `claude plugin details research-kit` shows 1 skill and 12 commands
+- [x] 4.13 Session 2 handoff
 
 ### Session 3: Ship
 
@@ -162,3 +162,15 @@ Resuming? Continue from the first unchecked task below.
 **Known problems:** LaTeX isn't installed on the build machine, so `write` was not exercised end to end and the toy paper isn't compiled. DBLP (bot check) and Semantic Scholar (429) are unreachable from this network; arXiv was intermittently 403.
 
 **Next task:** 4.0 apply `docs/dev/FEEDBACK.md` (empty in this run), then 4.1 mode `cite`.
+
+## Session 2 handoff (2026-12-08)
+
+**Built:** all 10 remaining modes (cite, read, review, revise, polish, idea, figures, experiment, dataset, kaggle), each following the §6 template with sub-files for rubrics, templates and helpers; 12 `commands/` shortcuts; the router lists all 12 modes with no "coming" marks. `claude plugin validate` shows 1 skill + 12 commands; `claude plugin details` shows them as 13 skills (see Deviations). Validator: 0 errors, 0 warnings, 12/12 modes; 108 tests pass.
+
+**Decisions and deviations:** drafting by five subagents with review before commit; commits out of plan order after a usage-limit interruption; mode-local data folders for dataset/kaggle; workspace contract extended (reviews/*, polish/, experiments/, lit/src/).
+
+**Known problems / [VERIFY] left open:** venue review-form scales and rebuttal limits (fetched at run time by the modes; ARR's 5000-character limit seen 2026-12-03); Kaggle CLI and `hf` CLI flag spellings; TikZ example in figures/diagrams.md not compiled (no LaTeX locally); venue column widths labelled "verify".
+
+**Suggested script additions (not made, for later):** `po_tools.py values` (figure values vs log), `po_tools.py count` (rebuttal paste-block length), a decimals check for Markdown files, and a `data_tools.py` (dedup, PII scan, κ/α). Modes currently carry these as small inline helpers.
+
+**Next task:** Phase 6 is mostly done during this run (6.1-6.3 files exist); 6.4 link check and README pass, then Phase 7.
