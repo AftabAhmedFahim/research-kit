@@ -75,12 +75,12 @@ Resuming? Continue from the first unchecked task below.
 - [x] 6.4 Link check; first-time-user pass on the README; CI green
 
 **Phase 7: Verify and ship**
-- [ ] 7.1 Definition-of-done checklist
+- [x] 7.1 Definition-of-done checklist
 - [x] 7.2 Manual trigger cases for at least 4 modes with `claude -p`
-- [ ] 7.3 CHANGELOG, tag `v0.1.0`, push the tag
-- [ ] 7.4 Release has the ZIP and SHA256SUMS
-- [ ] 7.5 Make the repo public
-- [ ] 7.6 Clean-HOME installs against the live repo (curl one-liner, PowerShell one-liner, plugin install)
+- [x] 7.3 CHANGELOG, tag `v0.1.0`, push the tag
+- [x] 7.4 Release has the ZIP and SHA256SUMS
+- [x] 7.5 Make the repo public
+- [x] 7.6 Clean-HOME installs against the live repo (curl one-liner, PowerShell one-liner, plugin install)
 - [ ] 7.7 Session 3 handoff and final report
 
 ## Environment (Phase 0, 2026-12-02)
@@ -145,6 +145,7 @@ Resuming? Continue from the first unchecked task below.
 - **CI installer matrix.** Installer tests run on ubuntu, macos and windows runners (bash and PowerShell), plus shellcheck and an offline lychee link check.
 - **Mode drafting.** The ten Phase 4 modes were drafted by five background subagents (two modes each, as plan §0.8 allows) and reviewed before commit: template headings and links (validator), §7 requirements, attribution markers, and every runnable snippet that matters was executed (polish's invariant checker on a real before/after pair; dataset's κ/α examples and the NFC claim, re-checked independently). Three agents were cut off by a usage limit and resumed later; commits therefore landed out of the plan's order (dataset and kaggle before figures and experiment).
 - **Mode-local data folders.** `dataset` and `kaggle` keep bulky intermediate files (`stats.json`, `pii_log.jsonl`, OOF predictions, submission CSVs) in the user's data/code folder (`<data_dir>`, `<code_dir>`), not under `research/`; the `research/` files reference them by path. `read` stores downloaded sources under `research/lit/src/<id>/` (added to the workspace contract).
+- **`npx skills add` [VERIFY §11.1] resolved.** Against the live repo, `npx skills add AftabAhmedFahim/research-kit --list` finds exactly one skill (`research-kit`), so the README needs no `--skill` flag.
 - **SYNTHETIC mark on JSON.** JSON can't carry a header line, and `registry.json` must stay a plain list for `po_tools.py bib`. The validator accepts a `.json` file under `examples/` when a README.md in its folder or an ancestor starts with the mark. Every other file carries the mark in its first lines.
 - **Survey dry run fixes (2026-12-03).** The dry run found four bugs (arXiv stopwords, a Crossref title-search miss, a 92-rounding prefix near-miss, accent-stripped keys); all fixed with tests. `po_tools.py lookup` gained `--doi`, prefix demotion to `check` and a `conflict` note. These only ever demote or add evidence; the seed's >= 92 / `check` rule is unchanged. Details in docs/TESTING.md section 2.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
@@ -174,3 +175,15 @@ Resuming? Continue from the first unchecked task below.
 **Suggested script additions (not made, for later):** `po_tools.py values` (figure values vs log), `po_tools.py count` (rebuttal paste-block length), a decimals check for Markdown files, and a `data_tools.py` (dedup, PII scan, κ/α). Modes currently carry these as small inline helpers.
 
 **Next task:** Phase 6 is mostly done during this run (6.1-6.3 files exist); 6.4 link check and README pass, then Phase 7.
+
+## Definition of done (2026-12-08)
+
+- [x] One portable skill; validator passes (0 errors, 0 warnings); SKILL.md 80 lines; 12 mode files following §6.
+- [x] No proprietary, unlicensed or NC content; every borrowed source is in UPSTREAM.lock.json (12 repos) and NOTICE.md (generated from the lock file).
+- [x] Scripts use only the standard library; 108 tests pass on Python 3.9 and 3.12 in CI.
+- [x] `claude plugin validate .` passes; the plugin installs from the live repo (SSH and HTTPS); the `/research-kit:<mode>` commands appear in `plugin details`.
+- [x] The ZIP's top-level folder is `research-kit/`; Claude-app upload steps are in docs/INSTALL.md (the upload itself is left to the maintainer).
+- [x] The README one-liners work from a clean environment (curl, PowerShell, plugin, npx skills).
+- [x] Every §11.2 doc exists; links pass (lychee offline + validator); HOW-IT-WAS-BUILT.md explains the process.
+- [x] CI, release and upstream-watch workflows green; v0.1.0 released; the repo is public.
+- [x] The toy example is marked SYNTHETIC (validator-enforced).

@@ -77,4 +77,21 @@ claude -p --plugin-dir ./plugins/research-kit --allowedTools "Read,Glob,Grep,Ski
 
 ## 4. Release verification log
 
-Filled in at each release (installers, plugin install from the live repo, trigger cases).
+### v0.1.0 (2026-12-08)
+
+Release: https://github.com/AftabAhmedFahim/research-kit/releases/tag/v0.1.0, assets `research-kit.zip` (68 files, single top-level folder `research-kit/`) and `SHA256SUMS` (`85d3bde2…5fe7fd4`, re-checked after download).
+
+All run against the live, public repository from clean temporary homes on Windows 11 (Git Bash, Windows PowerShell 5.1, Claude Code 2.1.332):
+
+| Check | Result |
+|---|---|
+| `curl -fsSL .../main/install.sh \| bash` (temporary `HOME`) | pass: downloaded latest release, checksum ok, installed 0.1.0 |
+| `irm .../main/install.ps1 \| iex` (temporary `RESEARCH_KIT_HOME`) | pass: same |
+| `claude plugin marketplace add AftabAhmedFahim/research-kit` + `claude plugin install research-kit@research-kit` (temporary `CLAUDE_CONFIG_DIR`) | pass over SSH, and over HTTPS with `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`; `plugin list` shows 0.1.0 enabled; `plugin details` lists the skill + 12 shortcuts |
+| `npx skills add AftabAhmedFahim/research-kit --list` | pass: "Found 1 skill: research-kit" (no `--skill` needed) |
+| CI on the release commit | pass: tests (3.9, 3.12), installers (ubuntu, macos, windows), shellcheck, lychee, `claude plugin validate` |
+| Release workflow | pass: tag matched plugin.json, tests ran, ZIP and SHA256SUMS attached |
+| Upstream watch (manual run) | pass: opened issue #1 "Upstream changes to review" (google-research/paper-orchestra and huggingface/skills moved since the pins) |
+| Claude app ZIP upload | **not tested by the build** (needs the maintainer's Claude account in a browser) |
+
+Installer behaviour on Linux and macOS is covered by the CI installer matrix (`tests/test_installers.py`, from a locally built ZIP).
