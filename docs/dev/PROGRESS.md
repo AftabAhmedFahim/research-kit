@@ -81,7 +81,7 @@ Resuming? Continue from the first unchecked task below.
 - [x] 7.4 Release has the ZIP and SHA256SUMS
 - [x] 7.5 Make the repo public
 - [x] 7.6 Clean-HOME installs against the live repo (curl one-liner, PowerShell one-liner, plugin install)
-- [ ] 7.7 Session 3 handoff and final report
+- [x] 7.7 Session 3 handoff and final report
 
 ## Environment (Phase 0, 2026-12-02)
 
@@ -187,3 +187,18 @@ Resuming? Continue from the first unchecked task below.
 - [x] Every §11.2 doc exists; links pass (lychee offline + validator); HOW-IT-WAS-BUILT.md explains the process.
 - [x] CI, release and upstream-watch workflows green; v0.1.0 released; the repo is public.
 - [x] The toy example is marked SYNTHETIC (validator-enforced).
+
+## Session 3 handoff (2026-12-08)
+
+**Built and shipped:** installers (`install.sh`, `install.ps1`) with SHA-256 verification, backups, `--project`, `--uninstall`, `--from-dir`; deterministic `tools/build_zip.py`; `release.yml`, `upstream-watch.yml` (+ `tools/upstream_watch.py`), Dependabot; CI with installer tests on Linux/macOS/Windows, shellcheck and lychee; all §11.2 documentation; v0.1.0 tagged and released (ZIP + SHA256SUMS); repository made public; every README install path verified from the live repo (docs/TESTING.md §4).
+
+**Open items for the maintainer:**
+- Upload `research-kit.zip` to the Claude app (Customize > Skills > + > + Create skill > Upload a skill) and try 2-3 modes there; record the result in docs/TESTING.md §4.
+- Issue #1 "Upstream changes to review": google-research/paper-orchestra and huggingface/skills moved after the pins. Handle with the maintenance prompt in docs/MAINTAINING.md.
+- The remaining 30 trigger cases in tests/trigger_cases.yaml (6 were run, all correct).
+- `write` has not been exercised end to end with LaTeX (none on the build machine): compile the toy paper once on a machine with TeX Live.
+- [VERIFY] items left in the modes (venue form scales, rebuttal limits, Kaggle/`hf` CLI flag spellings, venue column widths) are fetched or flagged at run time; re-check them during maintenance.
+- Optional script helpers suggested by the drafting agents (Session 2 handoff).
+- The project folder's ACL grant can be reverted if unwanted: `icacls C:\dev\research-kit-starter /remove:g "AFTAB_AHMED\aftab"` (the folder would become read-only again).
+
+**Next task:** none in the plan. For upkeep, use the maintenance prompt in docs/MAINTAINING.md.
