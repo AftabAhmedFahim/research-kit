@@ -52,7 +52,28 @@ claude plugin validate .
 
 ## 3. Manual trigger cases
 
-`tests/trigger_cases.yaml` lists example prompts per mode with the expected mode. They are run by hand (not in CI) with `claude -p`; results are recorded in section 4 once run.
+`tests/trigger_cases.yaml` lists 3 example prompts per mode with the expected mode. They are run by hand (not in CI), because each run uses a Claude account:
+
+```bash
+claude -p --plugin-dir ./plugins/research-kit --allowedTools "Read,Glob,Grep,Skill" --   "<prompt>
+
+(Trigger test: do not do the task. Decide which research-kit mode handles this request, then reply with exactly one line: MODE: <mode name>.)" < /dev/null
+```
+
+(Put the prompt after `--`: `--allowedTools` takes a list and would swallow it. Redirect stdin when looping, or `claude -p` reads the rest of the loop's input.)
+
+**Run of 2026-12-08** (Claude Code 2.1.332, plugin loaded with `--plugin-dir`, all 12 modes built):
+
+| Expected | Answer | Prompt |
+|---|---|---|
+| survey | survey | Find the related work on parameter-efficient fine-tuning for multilingual encoders, 2021-2025, only real papers. |
+| read | read | Deep-read arXiv 2106.09685 and give me a reproduction checklist. |
+| review | review | What would reviewers attack in this draft? Give me a prioritized fix list. |
+| cite | cite | Some of my citations might be hallucinated. Verify them. |
+| polish | polish | Remove filler and overclaiming from my abstract and show me a diff. |
+| experiment | experiment | I ran three seeds of each config; compute mean and std and tell me if the difference is significant. |
+
+6 of 6 correct, across 6 modes. Caveat: each answer took about 5 seconds, so the model most likely routed from the skill's description (which names every mode) rather than by reading the router table; the test confirms routing from a plain request, not that the mode file was then followed. The other 30 cases in the YAML file have not been run yet.
 
 ## 4. Release verification log
 

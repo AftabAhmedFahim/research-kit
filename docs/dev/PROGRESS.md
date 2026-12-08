@@ -69,14 +69,14 @@ Resuming? Continue from the first unchecked task below.
 - [x] 5.5 Installer tests in a temporary HOME from a local ZIP; ZIP top-level folder verified
 
 **Phase 6: Documentation**
-- [ ] 6.1 README.md
-- [ ] 6.2 docs/: INSTALL, USAGE, ARCHITECTURE, HOW-IT-WAS-BUILT, MAINTAINING, TESTING, RESPONSIBLE-USE, FAQ
-- [ ] 6.3 CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CHANGELOG, NOTICE, CITATION.cff, issue and PR templates
-- [ ] 6.4 Link check; first-time-user pass on the README; CI green
+- [x] 6.1 README.md
+- [x] 6.2 docs/: INSTALL, USAGE, ARCHITECTURE, HOW-IT-WAS-BUILT, MAINTAINING, TESTING, RESPONSIBLE-USE, FAQ
+- [x] 6.3 CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CHANGELOG, NOTICE, CITATION.cff, issue and PR templates
+- [x] 6.4 Link check; first-time-user pass on the README; CI green
 
 **Phase 7: Verify and ship**
 - [ ] 7.1 Definition-of-done checklist
-- [ ] 7.2 Manual trigger cases for at least 4 modes with `claude -p`
+- [x] 7.2 Manual trigger cases for at least 4 modes with `claude -p`
 - [ ] 7.3 CHANGELOG, tag `v0.1.0`, push the tag
 - [ ] 7.4 Release has the ZIP and SHA256SUMS
 - [ ] 7.5 Make the repo public

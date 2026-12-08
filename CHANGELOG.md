@@ -4,7 +4,7 @@ All notable changes to research-kit are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-03
+## [0.1.0] - 2026-12-08
 
 ### Added
 - One portable skill, `research-kit`, with a router `SKILL.md` and 12 modes: `idea`, `survey`, `read`, `dataset`, `experiment`, `kaggle`, `write`, `figures`, `review`, `revise`, `cite`, `polish`.
