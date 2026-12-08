@@ -22,10 +22,10 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 | survey | run a verified literature survey or draft related work | `modes/survey.md` |
 | read | deep-read one paper into structured notes and a reproduction checklist | `modes/read.md` |
 | dataset | design, annotate, document or publish a dataset | `modes/dataset.md` |
-| experiment | plan, run, log or analyse experiments and ablations (coming in v0.1.0) | `modes/experiment.md` |
+| experiment | plan, run, log or analyse experiments and ablations | `modes/experiment.md` |
 | kaggle | work a Kaggle competition: CV, baseline, submissions, writeup | `modes/kaggle.md` |
 | write | turn an idea and an experiment log into a compiled LaTeX paper | `modes/write.md` |
-| figures | make publication figures from the experiment log (coming in v0.1.0) | `modes/figures.md` |
+| figures | make publication figures from the experiment log | `modes/figures.md` |
 | review | simulate peer review of a compiled paper | `modes/review.md` |
 | revise | turn reviews into revisions and a point-by-point rebuttal | `modes/revise.md` |
 | cite | audit a bibliography and the paper's claims against evidence | `modes/cite.md` |
@@ -38,7 +38,6 @@ If the request is ambiguous, ask which mode, offering at most 4 options. Common 
 - "related work": `survey` builds it from verified searches; `write` places it inside a paper.
 - "help with my results": `experiment` analyses runs; `figures` plots them; `write` writes them up.
 
-A mode marked "coming in v0.1.0" has no file yet: say so, and offer the closest built mode.
 
 ## How users call a mode
 

@@ -51,10 +51,10 @@ Resuming? Continue from the first unchecked task below.
 - [x] 4.5 Mode `polish`
 - [x] 4.6 Mode `idea`
 - [x] 4.7 Mode `figures`
-- [ ] 4.8 Mode `experiment`
+- [x] 4.8 Mode `experiment`
 - [x] 4.9 Mode `dataset`
 - [x] 4.10 Mode `kaggle`
-- [ ] 4.11 12 `commands/` files; remove the "coming in v0.1.0" marks
+- [x] 4.11 12 `commands/` files; remove the "coming in v0.1.0" marks
 - [ ] 4.12 `claude plugin details research-kit` shows 1 skill and 12 commands
 - [ ] 4.13 Session 2 handoff
 
