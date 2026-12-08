@@ -53,7 +53,7 @@ Resuming? Continue from the first unchecked task below.
 - [ ] 4.7 Mode `figures`
 - [ ] 4.8 Mode `experiment`
 - [x] 4.9 Mode `dataset`
-- [ ] 4.10 Mode `kaggle`
+- [x] 4.10 Mode `kaggle`
 - [ ] 4.11 12 `commands/` files; remove the "coming in v0.1.0" marks
 - [ ] 4.12 `claude plugin details research-kit` shows 1 skill and 12 commands
 - [ ] 4.13 Session 2 handoff
@@ -143,6 +143,8 @@ Resuming? Continue from the first unchecked task below.
 - **Order (Phase 5 before Phase 4 finished).** The installers and release automation were built while background subagents drafted the Phase 4 modes; they share no files. 5.0 (FEEDBACK) had no notes.
 - **Installer extras.** Both installers accept `--from-dir`/`-FromDir` (a folder with `research-kit.zip` + `SHA256SUMS`) for offline installs and tests, and `RESEARCH_KIT_RELEASES_URL` to point at a mirror; `install.ps1` also reads its options from `RESEARCH_KIT_*` environment variables because `irm | iex` can't pass parameters, and `RESEARCH_KIT_HOME` overrides the home folder for tests. The ZIP also carries LICENSE.txt, NOTICE.md and the upstream license texts (Apache-2.0 redistribution needs the license text, not a link).
 - **CI installer matrix.** Installer tests run on ubuntu, macos and windows runners (bash and PowerShell), plus shellcheck and an offline lychee link check.
+- **Mode drafting.** The ten Phase 4 modes were drafted by five background subagents (two modes each, as plan §0.8 allows) and reviewed before commit: template headings and links (validator), §7 requirements, attribution markers, and every runnable snippet that matters was executed (polish's invariant checker on a real before/after pair; dataset's κ/α examples and the NFC claim, re-checked independently). Three agents were cut off by a usage limit and resumed later; commits therefore landed out of the plan's order (dataset and kaggle before figures and experiment).
+- **Mode-local data folders.** `dataset` and `kaggle` keep bulky intermediate files (`stats.json`, `pii_log.jsonl`, OOF predictions, submission CSVs) in the user's data/code folder (`<data_dir>`, `<code_dir>`), not under `research/`; the `research/` files reference them by path. `read` stores downloaded sources under `research/lit/src/<id>/` (added to the workspace contract).
 - **SYNTHETIC mark on JSON.** JSON can't carry a header line, and `registry.json` must stay a plain list for `po_tools.py bib`. The validator accepts a `.json` file under `examples/` when a README.md in its folder or an ancestor starts with the mark. Every other file carries the mark in its first lines.
 - **Survey dry run fixes (2026-12-03).** The dry run found four bugs (arXiv stopwords, a Crossref title-search miss, a 92-rounding prefix near-miss, accent-stripped keys); all fixed with tests. `po_tools.py lookup` gained `--doi`, prefix demotion to `check` and a `conflict` note. These only ever demote or add evidence; the seed's >= 92 / `check` rule is unchanged. Details in docs/TESTING.md section 2.
 - **Script paths.** The plan doesn't say how modes locate `scripts/`. Following the skills docs, SKILL.md defines the skill folder via `${CLAUDE_SKILL_DIR}` (substituted in Claude Code) and falls back to "the folder holding this SKILL.md" in the Claude app.
