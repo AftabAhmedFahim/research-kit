@@ -48,7 +48,7 @@ Resuming? Continue from the first unchecked task below.
 - [x] 4.2 Mode `read`
 - [x] 4.3 Mode `review`
 - [x] 4.4 Mode `revise`
-- [ ] 4.5 Mode `polish`
+- [x] 4.5 Mode `polish`
 - [ ] 4.6 Mode `idea`
 - [ ] 4.7 Mode `figures`
 - [ ] 4.8 Mode `experiment`

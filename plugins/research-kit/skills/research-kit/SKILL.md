@@ -29,7 +29,7 @@ Every mode refuses to invent results, numbers or citations: missing facts become
 | review | simulate peer review of a compiled paper | `modes/review.md` |
 | revise | turn reviews into revisions and a point-by-point rebuttal | `modes/revise.md` |
 | cite | audit a bibliography and the paper's claims against evidence | `modes/cite.md` |
-| polish | edit for academic tone without changing meaning (coming in v0.1.0) | `modes/polish.md` |
+| polish | edit for academic tone without changing meaning | `modes/polish.md` |
 
 Read only the chosen `modes/<mode>.md`, then follow it. Don't load other mode files unless that mode hands off to them.
 
