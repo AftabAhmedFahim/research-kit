@@ -50,7 +50,7 @@ Resuming? Continue from the first unchecked task below.
 - [x] 4.4 Mode `revise`
 - [x] 4.5 Mode `polish`
 - [x] 4.6 Mode `idea`
-- [ ] 4.7 Mode `figures`
+- [x] 4.7 Mode `figures`
 - [ ] 4.8 Mode `experiment`
 - [x] 4.9 Mode `dataset`
 - [x] 4.10 Mode `kaggle`
